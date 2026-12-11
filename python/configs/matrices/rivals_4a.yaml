@@ -1,0 +1,37 @@
+# COMPETITIVE FINE-TUNE (2026-12-08): stage 4a, each car races three scripted rivals.
+#
+# Starts from the finished final_stage3.yaml model of the same mode and seed
+# (initialize_from), so it needs final_naive_s1 / final_pbrs_s1 to be complete first.
+# Same base reward as the final set (lap bonus 5, fall -2, gamma 0.99, wall penalty in every
+# mode) plus the aggression incentives meant for this fine-tune:
+# r_knockout 2 (a rival you hit falls off) and r_spin_out 0.3 (a hit that spins a rival).
+# Naive also pays its overtake bonus (0.5 per place gained, farmable); pbrs uses its rank
+# potential instead. 2 laps, so races fit the 120 s limit (4 laps take ~128 s).
+# num_areas 5: one area per circuit in every Unity process (4 cars each).
+#
+#   python -m kart496.run_experiments configs/matrices/rivals_4a.yaml --env build --num-envs 4 --parallel-runs 2 --seeds 1
+name: rivals
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 2500000
+  seeds: [1, 2, 3]
+  env_params:
+    stage: 4a
+    track: mix
+    num_areas: 5
+    laps_per_episode: 2
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    r_lap_bonus: 5.0
+    r_elimination_penalty: -2.0
+    r_knockout: 2.0
+    r_spin_out: 0.3
+    gamma: 0.99
+runs:
+  - name: naive
+    env_params: {reward_mode: naive_dense}
+    initialize_from: final_naive_s{seed}
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}
+    initialize_from: final_pbrs_s{seed}

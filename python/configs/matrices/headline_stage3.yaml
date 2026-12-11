@@ -1,0 +1,48 @@
+# HEADLINE EXPERIMENT: reward shaping on stage 3, solo, paint off.
+#
+#   sparse       laps, place, elimination and time only
+#   naive        + per-event bonuses (progress, charge zone, item pickups) -> farmable
+#   pbrs         + potential-based shaping -> dense but not farmable
+#
+# Each reward mode x seed is its OWN run from scratch. Inside a run the curriculum
+# goes 0 -> 1 -> 2 -> 3 under that same reward mode, so no run ever starts from a
+# checkpoint trained with another mode. Stages advance after a fixed share of the
+# step budget ("measure: progress"), identically for all three modes; a reward
+# threshold would not be comparable across modes. If a mode learns nothing in the
+# early stages (sparse might), that is itself a result to report.
+#
+#   python -m kart496.run_experiments configs/matrices/headline_stage3.yaml --env build
+#
+# Run ids: headline_sparse_s1 ... headline_pbrs_s3 (9 runs). Only headline_sparse_s1, the
+# sparse baseline, is in the report; the multi-circuit sets (tracks_stage3.yaml onwards)
+# replaced the single-circuit naive and pbrs runs.
+
+name: headline
+
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 4000000
+  seeds: [1, 2, 3]
+  env_params:
+    num_areas: 8
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+  curriculum:
+    parameter: stage
+    measure: progress            # fixed step shares; "reward" is possible for single-mode runs
+    signal_smoothing: false
+    min_lesson_length: 0
+    lessons:
+      - {value: 0, threshold: 0.10}    # stage 0 for the first 10% of the budget
+      - {value: 1, threshold: 0.25}    # stage 1 until 25%
+      - {value: 2, threshold: 0.50}    # stage 2 until 50%
+      - {value: 3}                     # stage 3 for the second half
+
+runs:
+  - name: sparse
+    env_params: {reward_mode: sparse}
+  - name: naive
+    env_params: {reward_mode: naive_dense}
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}

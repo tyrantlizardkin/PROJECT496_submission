@@ -1,0 +1,60 @@
+# Stage 4b: self-play. Four learning cars per area, one team id each
+# (Unity registers them as Kart?team=0 .. Kart?team=3).
+#
+# How ML-Agents self-play works: one team learns at a time while the other teams are
+# driven by frozen past snapshots of the same policy. Every `save_steps` a snapshot is
+# stored, every `swap_steps` the opponents switch to another stored snapshot, and every
+# `team_change` steps the learning team rotates.
+#
+# ML-Agents self-play was designed for two opposing teams. A four-way free-for-all runs
+# through the same code, but the ELO value it logs assumes win/lose/draw between two sides
+# and is not meaningful here; use Kart/Place and Kart/NetPositionChange instead.
+
+behaviors:
+  Kart:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 20480
+      learning_rate: 3.0e-4
+      learning_rate_schedule: constant   # self-play runs are open-ended
+      beta: 5.0e-3
+      beta_schedule: constant
+      epsilon: 0.2
+      epsilon_schedule: constant
+      lambd: 0.95
+      num_epoch: 3
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    time_horizon: 256
+    max_steps: 4000000
+    summary_freq: 10000
+    checkpoint_interval: 25000
+    keep_checkpoints: 200
+    threaded: false
+    self_play:
+      save_steps: 50000            # store a snapshot this often
+      team_change: 200000          # rotate the learning team this often
+      swap_steps: 10000            # opponents pick a new snapshot this often
+      window: 10                   # how many past snapshots opponents are drawn from
+      play_against_latest_model_ratio: 0.5
+      initial_elo: 1200.0
+
+environment_parameters:
+  stage: 5.0                       # 4b
+  reward_mode: 2.0
+  gamma: 0.99
+  num_areas: 4.0                   # four cars per area, so fewer areas
+
+engine_settings:
+  time_scale: 20
+  no_graphics: true
+
+torch_settings:
+  device: cpu

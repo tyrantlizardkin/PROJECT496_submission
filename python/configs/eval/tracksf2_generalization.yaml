@@ -1,0 +1,27 @@
+# The -2 set (tracksf2_stage3.yaml) on HOOK (held out) and CIRCUIT (training circuit), stage 3.
+# Same protocol as tracks_generalization.yaml; the random and scripted baselines are there.
+#
+#   python -m kart496.evaluate --suite configs/eval/tracksf2_generalization.yaml --env build --out-dir eval/tracksf2
+
+defaults:
+  stage: "3"
+  reward_mode: naive_dense     # only affects the logged reward terms, not behaviour
+  episodes: 20
+  laps: 2
+  param: ["r_elimination_penalty=-2"]
+
+entries:
+  - {policy: "onnx:results/tracksf2_naive_s1/Kart.onnx", label: naive_s1, track: hook}
+  - {policy: "onnx:results/tracksf2_naive_s2/Kart.onnx", label: naive_s2, track: hook}
+  - {policy: "onnx:results/tracksf2_naive_s3/Kart.onnx", label: naive_s3, track: hook}
+  - {policy: "onnx:results/tracksf2_pbrs_s1/Kart.onnx", label: pbrs_s1, track: hook, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracksf2_pbrs_s2/Kart.onnx", label: pbrs_s2, track: hook, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracksf2_pbrs_s3/Kart.onnx", label: pbrs_s3, track: hook, reward_mode: pbrs_dense}
+
+  - {policy: "onnx:results/tracksf2_naive_s1/Kart.onnx", label: naive_s1, track: circuit}
+  - {policy: "onnx:results/tracksf2_naive_s2/Kart.onnx", label: naive_s2, track: circuit}
+  - {policy: "onnx:results/tracksf2_naive_s3/Kart.onnx", label: naive_s3, track: circuit}
+  - {policy: "onnx:results/tracksf2_pbrs_s1/Kart.onnx", label: pbrs_s1, track: circuit, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracksf2_pbrs_s2/Kart.onnx", label: pbrs_s2, track: circuit, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracksf2_pbrs_s3/Kart.onnx", label: pbrs_s3, track: circuit, reward_mode: pbrs_dense}
+

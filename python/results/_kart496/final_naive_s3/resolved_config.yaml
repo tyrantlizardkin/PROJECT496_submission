@@ -1,0 +1,77 @@
+behaviors:
+  Kart:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 20480
+      learning_rate: 0.0003
+      learning_rate_schedule: linear
+      beta: 0.005
+      beta_schedule: constant
+      epsilon: 0.2
+      epsilon_schedule: linear
+      lambd: 0.95
+      num_epoch: 3
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    time_horizon: 256
+    max_steps: 4000000
+    summary_freq: 10000
+    checkpoint_interval: 25000
+    keep_checkpoints: 200
+    threaded: false
+environment_parameters:
+  stage:
+    curriculum:
+    - name: stage_0
+      value: 0.0
+      completion_criteria:
+        measure: progress
+        behavior: Kart
+        signal_smoothing: false
+        min_lesson_length: 0
+        threshold: 0.1
+    - name: stage_1
+      value: 1.0
+      completion_criteria:
+        measure: progress
+        behavior: Kart
+        signal_smoothing: false
+        min_lesson_length: 0
+        threshold: 0.25
+    - name: stage_2
+      value: 2.0
+      completion_criteria:
+        measure: progress
+        behavior: Kart
+        signal_smoothing: false
+        min_lesson_length: 0
+        threshold: 0.5
+    - name: stage_3
+      value: 3.0
+  reward_mode: 1.0
+  gamma: 0.99
+  num_areas: 10.0
+  track: -1.0
+  paint_charge: 0.0
+  paint_cliff: 0.0
+  paint_jump: 0.0
+  r_lap_bonus: 5.0
+  r_elimination_penalty: -2.0
+engine_settings:
+  time_scale: 20.0
+  no_graphics: true
+torch_settings:
+  device: cpu
+env_settings:
+  env_path: C:\Users\Josh\Desktop\PROJECT496_training\Builds\Training\PROJECT496.exe
+  num_envs: 4
+  base_port: 5019
+  seed: 3
+  timeout_wait: 120

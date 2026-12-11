@@ -1,0 +1,31 @@
+# The overnight reward-redesign screen (redesign_stage3.yaml, pbrs only, seeds 1-2) on HOOK
+# (held out) and CIRCUIT, stage 3. Each entry uses its own variant's reward settings, which
+# only affect the logged reward terms, not behaviour.
+#
+#   python -m kart496.evaluate --suite configs/eval/redesign_generalization.yaml --env build --out-dir eval/redesign
+
+defaults:
+  stage: "3"
+  reward_mode: pbrs_dense
+  episodes: 20
+  laps: 2
+
+entries:
+  - {policy: "onnx:results/redesign_g998_s1/Kart.onnx", label: g998_s1, track: hook, param: ["gamma=0.998", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_g998_s2/Kart.onnx", label: g998_s2, track: hook, param: ["gamma=0.998", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_g998_f10_s1/Kart.onnx", label: g998_f10_s1, track: hook, param: ["gamma=0.998", "r_elimination_penalty=-10"]}
+  - {policy: "onnx:results/redesign_g998_f10_s2/Kart.onnx", label: g998_f10_s2, track: hook, param: ["gamma=0.998", "r_elimination_penalty=-10"]}
+  - {policy: "onnx:results/redesign_g995_s1/Kart.onnx", label: g995_s1, track: hook, param: ["gamma=0.995", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_g995_s2/Kart.onnx", label: g995_s2, track: hook, param: ["gamma=0.995", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_lap5_s1/Kart.onnx", label: lap5_s1, track: hook, param: ["r_lap_bonus=5", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_lap5_s2/Kart.onnx", label: lap5_s2, track: hook, param: ["r_lap_bonus=5", "r_elimination_penalty=-2"]}
+
+  - {policy: "onnx:results/redesign_g998_s1/Kart.onnx", label: g998_s1, track: circuit, param: ["gamma=0.998", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_g998_s2/Kart.onnx", label: g998_s2, track: circuit, param: ["gamma=0.998", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_g998_f10_s1/Kart.onnx", label: g998_f10_s1, track: circuit, param: ["gamma=0.998", "r_elimination_penalty=-10"]}
+  - {policy: "onnx:results/redesign_g998_f10_s2/Kart.onnx", label: g998_f10_s2, track: circuit, param: ["gamma=0.998", "r_elimination_penalty=-10"]}
+  - {policy: "onnx:results/redesign_g995_s1/Kart.onnx", label: g995_s1, track: circuit, param: ["gamma=0.995", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_g995_s2/Kart.onnx", label: g995_s2, track: circuit, param: ["gamma=0.995", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_lap5_s1/Kart.onnx", label: lap5_s1, track: circuit, param: ["r_lap_bonus=5", "r_elimination_penalty=-2"]}
+  - {policy: "onnx:results/redesign_lap5_s2/Kart.onnx", label: lap5_s2, track: circuit, param: ["r_lap_bonus=5", "r_elimination_penalty=-2"]}
+

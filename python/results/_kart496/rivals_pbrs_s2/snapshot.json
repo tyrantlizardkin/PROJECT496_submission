@@ -1,0 +1,140 @@
+{
+  "run_id": "rivals_pbrs_s2",
+  "matrix": "rivals",
+  "variant": "pbrs",
+  "seed": 2,
+  "algorithm": "PPO",
+  "reward_mode": "pbrs_dense",
+  "stage": "4a",
+  "env_params": {
+    "stage": 4.0,
+    "reward_mode": 2.0,
+    "gamma": 0.99,
+    "num_areas": 5.0,
+    "track": -1.0,
+    "laps_per_episode": 2.0,
+    "paint_charge": 0.0,
+    "paint_cliff": 0.0,
+    "paint_jump": 0.0,
+    "r_lap_bonus": 5.0,
+    "r_elimination_penalty": -2.0,
+    "r_knockout": 2.0,
+    "r_spin_out": 0.3
+  },
+  "curriculum": null,
+  "max_steps": 2500000,
+  "trainer_config_source": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\configs\\trainer\\kart_ppo.yaml",
+  "resolved_config": {
+    "behaviors": {
+      "Kart": {
+        "trainer_type": "ppo",
+        "hyperparameters": {
+          "batch_size": 1024,
+          "buffer_size": 20480,
+          "learning_rate": 0.0003,
+          "learning_rate_schedule": "linear",
+          "beta": 0.005,
+          "beta_schedule": "constant",
+          "epsilon": 0.2,
+          "epsilon_schedule": "linear",
+          "lambd": 0.95,
+          "num_epoch": 3
+        },
+        "network_settings": {
+          "normalize": false,
+          "hidden_units": 256,
+          "num_layers": 2
+        },
+        "reward_signals": {
+          "extrinsic": {
+            "gamma": 0.99,
+            "strength": 1.0
+          }
+        },
+        "time_horizon": 256,
+        "max_steps": 2500000,
+        "summary_freq": 10000,
+        "checkpoint_interval": 25000,
+        "keep_checkpoints": 200,
+        "threaded": false
+      }
+    },
+    "environment_parameters": {
+      "stage": 4.0,
+      "reward_mode": 2.0,
+      "gamma": 0.99,
+      "num_areas": 5.0,
+      "track": -1.0,
+      "laps_per_episode": 2.0,
+      "paint_charge": 0.0,
+      "paint_cliff": 0.0,
+      "paint_jump": 0.0,
+      "r_lap_bonus": 5.0,
+      "r_elimination_penalty": -2.0,
+      "r_knockout": 2.0,
+      "r_spin_out": 0.3
+    },
+    "engine_settings": {
+      "time_scale": 20.0,
+      "no_graphics": true
+    },
+    "torch_settings": {
+      "device": "cpu"
+    },
+    "env_settings": {
+      "env_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\Builds\\Training\\PROJECT496.exe",
+      "num_envs": 4,
+      "base_port": 5019,
+      "seed": 2,
+      "timeout_wait": 120
+    }
+  },
+  "command": [
+    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\.venv\\Scripts\\python.exe",
+    "-m",
+    "mlagents.trainers.learn",
+    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\_kart496\\rivals_pbrs_s2\\resolved_config.yaml",
+    "--run-id",
+    "rivals_pbrs_s2",
+    "--seed",
+    "2",
+    "--results-dir",
+    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results",
+    "--base-port",
+    "5019",
+    "--time-scale",
+    "20.0",
+    "--torch-device",
+    "cpu",
+    "--timeout-wait",
+    "120",
+    "--env",
+    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\Builds\\Training\\PROJECT496.exe",
+    "--num-envs",
+    "4",
+    "--no-graphics",
+    "--initialize-from",
+    "final_pbrs_s2"
+  ],
+  "git": {
+    "commit": "unknown",
+    "dirty": null
+  },
+  "packages": {
+    "mlagents": "1.1.0",
+    "mlagents-envs": "1.1.0",
+    "torch": "2.2.2",
+    "numpy": "1.23.5",
+    "onnx": "1.15.0",
+    "onnxruntime": "1.17.3",
+    "stable-baselines3": "2.3.2",
+    "gymnasium": "0.29.1",
+    "tensorboard": "2.14.1",
+    "protobuf": "3.20.3",
+    "grpcio": "1.48.2",
+    "kart496": "0.1.0"
+  },
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "started": "2026-12-08T14:43:54"
+}

@@ -1,0 +1,34 @@
+# Does a policy drive a circuit it has never seen? Each trained model (and the two
+# baselines) on HOOK, the held-out circuit, and on CIRCUIT, a training circuit, at
+# stage 3. A policy that learned to read the road should do almost as well on HOOK;
+# one that memorised its training circuits will not.
+#
+#   python -m kart496.evaluate --suite configs/eval/tracks_generalization.yaml --env build
+#
+# Output: eval/<label>_stage3_<track>_<mode>.csv. Unity is started once per entry.
+
+defaults:
+  stage: "3"
+  reward_mode: naive_dense     # only affects the logged reward terms, not behaviour
+  episodes: 20
+  laps: 2
+
+entries:
+  - {policy: random, label: random, track: hook}
+  - {policy: scripted, label: scripted, track: hook}
+  - {policy: random, label: random, track: circuit}
+  - {policy: scripted, label: scripted, track: circuit}
+
+  - {policy: "onnx:results/tracks_naive_s1/Kart.onnx", label: naive_s1, track: hook}
+  - {policy: "onnx:results/tracks_naive_s2/Kart.onnx", label: naive_s2, track: hook}
+  - {policy: "onnx:results/tracks_naive_s3/Kart.onnx", label: naive_s3, track: hook}
+  - {policy: "onnx:results/tracks_pbrs_s1/Kart.onnx", label: pbrs_s1, track: hook, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracks_pbrs_s2/Kart.onnx", label: pbrs_s2, track: hook, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracks_pbrs_s3/Kart.onnx", label: pbrs_s3, track: hook, reward_mode: pbrs_dense}
+
+  - {policy: "onnx:results/tracks_naive_s1/Kart.onnx", label: naive_s1, track: circuit}
+  - {policy: "onnx:results/tracks_naive_s2/Kart.onnx", label: naive_s2, track: circuit}
+  - {policy: "onnx:results/tracks_naive_s3/Kart.onnx", label: naive_s3, track: circuit}
+  - {policy: "onnx:results/tracks_pbrs_s1/Kart.onnx", label: pbrs_s1, track: circuit, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracks_pbrs_s2/Kart.onnx", label: pbrs_s2, track: circuit, reward_mode: pbrs_dense}
+  - {policy: "onnx:results/tracks_pbrs_s3/Kart.onnx", label: pbrs_s3, track: circuit, reward_mode: pbrs_dense}

@@ -1,0 +1,872 @@
+{
+    "name": "root",
+    "gauges": {
+        "Kart.Policy.Entropy.mean": {
+            "value": 4.468496322631836,
+            "min": 4.100440979003906,
+            "max": 4.787351608276367,
+            "count": 400
+        },
+        "Kart.Policy.Entropy.sum": {
+            "value": 46079.1328125,
+            "min": 29333.455078125,
+            "max": 78167.875,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.stage.mean": {
+            "value": 3.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.stage.sum": {
+            "value": 3.0,
+            "min": 0.0,
+            "max": 3.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.reward_mode.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.reward_mode.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.gamma.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.gamma.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.num_areas.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.num_areas.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.track.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.track.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.paint_charge.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.paint_charge.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.paint_cliff.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.paint_cliff.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.paint_jump.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.paint_jump.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.r_elimination_penalty.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Environment.LessonNumber.r_elimination_penalty.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 400
+        },
+        "Kart.Step.mean": {
+            "value": 3999934.0,
+            "min": 9984.0,
+            "max": 3999934.0,
+            "count": 400
+        },
+        "Kart.Step.sum": {
+            "value": 3999934.0,
+            "min": 9984.0,
+            "max": 3999934.0,
+            "count": 400
+        },
+        "Kart.Policy.ExtrinsicValueEstimate.mean": {
+            "value": -1.0538182258605957,
+            "min": -1.3371390104293823,
+            "max": -0.19201041758060455,
+            "count": 400
+        },
+        "Kart.Policy.ExtrinsicValueEstimate.sum": {
+            "value": -45.314186096191406,
+            "min": -84.55953216552734,
+            "max": -7.488406181335449,
+            "count": 400
+        },
+        "Kart.IsTraining.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 400
+        },
+        "Kart.IsTraining.sum": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 400
+        },
+        "Kart.Losses.PolicyLoss.mean": {
+            "value": 0.02158115404745331,
+            "min": 0.01946923575887922,
+            "max": 0.030763937219550522,
+            "count": 193
+        },
+        "Kart.Losses.PolicyLoss.sum": {
+            "value": 0.02158115404745331,
+            "min": 0.01946923575887922,
+            "max": 0.030763937219550522,
+            "count": 193
+        },
+        "Kart.Losses.ValueLoss.mean": {
+            "value": 0.036790504461775224,
+            "min": 9.025500433684404e-05,
+            "max": 0.07572307903319597,
+            "count": 193
+        },
+        "Kart.Losses.ValueLoss.sum": {
+            "value": 0.036790504461775224,
+            "min": 9.025500433684404e-05,
+            "max": 0.07572307903319597,
+            "count": 193
+        },
+        "Kart.Policy.LearningRate.mean": {
+            "value": 3.1487489507500046e-07,
+            "min": 3.1487489507500046e-07,
+            "max": 0.0002983104005632,
+            "count": 193
+        },
+        "Kart.Policy.LearningRate.sum": {
+            "value": 3.1487489507500046e-07,
+            "min": 3.1487489507500046e-07,
+            "max": 0.0002983104005632,
+            "count": 193
+        },
+        "Kart.Policy.Epsilon.mean": {
+            "value": 0.10010492500000003,
+            "min": 0.10010492500000003,
+            "max": 0.19943680000000003,
+            "count": 193
+        },
+        "Kart.Policy.Epsilon.sum": {
+            "value": 0.10010492500000003,
+            "min": 0.10010492500000003,
+            "max": 0.19943680000000003,
+            "count": 193
+        },
+        "Kart.Policy.Beta.mean": {
+            "value": 0.005000000000000001,
+            "min": 0.005,
+            "max": 0.005000000000000001,
+            "count": 193
+        },
+        "Kart.Policy.Beta.sum": {
+            "value": 0.005000000000000001,
+            "min": 0.005,
+            "max": 0.005000000000000001,
+            "count": 193
+        },
+        "Kart.Environment.EpisodeLength.mean": {
+            "value": 829.9166666666666,
+            "min": 183.29545454545453,
+            "max": 1200.0,
+            "count": 379
+        },
+        "Kart.Environment.EpisodeLength.sum": {
+            "value": 9959.0,
+            "min": 884.0,
+            "max": 38400.0,
+            "count": 379
+        },
+        "Kart.Kart.LapsCompleted.mean": {
+            "value": 1.8333333333333333,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 379
+        },
+        "Kart.Kart.LapsCompleted.sum": {
+            "value": 22.0,
+            "min": 0.0,
+            "max": 38.0,
+            "count": 379
+        },
+        "Kart.Kart.LapCompletion.mean": {
+            "value": 0.9166666666666666,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 379
+        },
+        "Kart.Kart.LapCompletion.sum": {
+            "value": 11.0,
+            "min": 0.0,
+            "max": 19.0,
+            "count": 379
+        },
+        "Kart.Kart.Fell.mean": {
+            "value": 0.08333333333333333,
+            "min": 0.0,
+            "max": 1.0,
+            "count": 379
+        },
+        "Kart.Kart.Fell.sum": {
+            "value": 1.0,
+            "min": 0.0,
+            "max": 52.0,
+            "count": 379
+        },
+        "Kart.Kart.EpisodeSeconds.mean": {
+            "value": 83.0744587580363,
+            "min": 18.407043928449806,
+            "max": 120.01187133789062,
+            "count": 379
+        },
+        "Kart.Kart.EpisodeSeconds.sum": {
+            "value": 996.8935050964355,
+            "min": 88.45716857910156,
+            "max": 3840.3798828125,
+            "count": 379
+        },
+        "Kart.Kart.Distance.mean": {
+            "value": 1555.189717610677,
+            "min": 37.016353607177734,
+            "max": 1654.3663058810764,
+            "count": 379
+        },
+        "Kart.Kart.Distance.sum": {
+            "value": 18662.276611328125,
+            "min": 464.8645439147949,
+            "max": 30633.226684570312,
+            "count": 379
+        },
+        "Kart.Kart.ZoneSteps.mean": {
+            "value": 111.41666666666667,
+            "min": 0.0,
+            "max": 568.2222222222222,
+            "count": 379
+        },
+        "Kart.Kart.ZoneSteps.sum": {
+            "value": 1337.0,
+            "min": 0.0,
+            "max": 6051.0,
+            "count": 379
+        },
+        "Kart.Kart.ZoneEntries.mean": {
+            "value": 0.4166666666666667,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 379
+        },
+        "Kart.Kart.ZoneEntries.sum": {
+            "value": 5.0,
+            "min": 0.0,
+            "max": 13.0,
+            "count": 379
+        },
+        "Kart.Kart.ItemPickups.mean": {
+            "value": 1.8333333333333333,
+            "min": 0.0,
+            "max": 2.6,
+            "count": 379
+        },
+        "Kart.Kart.ItemPickups.sum": {
+            "value": 22.0,
+            "min": 0.0,
+            "max": 48.0,
+            "count": 379
+        },
+        "Kart.Kart.Overtakes.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.Overtakes.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.NetPositionChange.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.NetPositionChange.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.WallSteps.mean": {
+            "value": 345.6666666666667,
+            "min": 54.81818181818182,
+            "max": 3850.21875,
+            "count": 379
+        },
+        "Kart.Kart.WallSteps.sum": {
+            "value": 4148.0,
+            "min": 748.0,
+            "max": 123207.0,
+            "count": 379
+        },
+        "Kart.Kart.BoostSeconds.mean": {
+            "value": 3.566668232282003,
+            "min": 0.7449994683265686,
+            "max": 8.66000747680664,
+            "count": 379
+        },
+        "Kart.Kart.BoostSeconds.sum": {
+            "value": 42.80001878738403,
+            "min": 5.959995746612549,
+            "max": 88.72111320495605,
+            "count": 379
+        },
+        "Kart.Kart.DriftSeconds.mean": {
+            "value": 30.267168680826824,
+            "min": 1.00249923641483,
+            "max": 39.72071838378906,
+            "count": 379
+        },
+        "Kart.Kart.DriftSeconds.sum": {
+            "value": 363.2060241699219,
+            "min": 9.23999285697937,
+            "max": 597.8900604248047,
+            "count": 379
+        },
+        "Kart.Kart.ItemsUsed.mean": {
+            "value": 1.8333333333333333,
+            "min": 0.0,
+            "max": 2.6,
+            "count": 379
+        },
+        "Kart.Kart.ItemsUsed.sum": {
+            "value": 22.0,
+            "min": 0.0,
+            "max": 48.0,
+            "count": 379
+        },
+        "Kart.Kart.ShotHits.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.ShotHits.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.SpinOutsCaused.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.SpinOutsCaused.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.Knockouts.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.Knockouts.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Kart.ZoneStepsPerLap.mean": {
+            "value": 55.708333333333336,
+            "min": 0.0,
+            "max": 534.7222222222222,
+            "count": 379
+        },
+        "Kart.Kart.ZoneStepsPerLap.sum": {
+            "value": 668.5,
+            "min": 0.0,
+            "max": 5887.0,
+            "count": 379
+        },
+        "Kart.Kart.PickupsPerLap.mean": {
+            "value": 1.0833333333333333,
+            "min": 0.0,
+            "max": 1.3,
+            "count": 379
+        },
+        "Kart.Kart.PickupsPerLap.sum": {
+            "value": 13.0,
+            "min": 0.0,
+            "max": 24.0,
+            "count": 379
+        },
+        "Kart.Reward.Lap.mean": {
+            "value": 1.8333333333333333,
+            "min": 0.0,
+            "max": 2.0,
+            "count": 379
+        },
+        "Kart.Reward.Lap.sum": {
+            "value": 22.0,
+            "min": 0.0,
+            "max": 38.0,
+            "count": 379
+        },
+        "Kart.Reward.Place.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Place.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Elimination.mean": {
+            "value": -0.16666666666666666,
+            "min": -2.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Elimination.sum": {
+            "value": -2.0,
+            "min": -104.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Time.mean": {
+            "value": -0.8307406678795815,
+            "min": -1.2001066207885742,
+            "max": -0.18407008796930313,
+            "count": 379
+        },
+        "Kart.Reward.Time.sum": {
+            "value": -9.968888014554977,
+            "min": -38.403411865234375,
+            "max": -0.8845670819282532,
+            "count": 379
+        },
+        "Kart.Reward.Progress.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Progress.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.ChargeZone.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.ChargeZone.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Item.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Item.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Overtake.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Overtake.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Wall.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Wall.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.PbrsProgress.mean": {
+            "value": -6.776081999142964,
+            "min": -8.100346618228489,
+            "max": -0.37028498761355877,
+            "count": 379
+        },
+        "Kart.Reward.PbrsProgress.sum": {
+            "value": -81.31298398971558,
+            "min": -118.7729721069336,
+            "max": -4.34096497297287,
+            "count": 379
+        },
+        "Kart.Reward.PbrsMeter.mean": {
+            "value": -0.062489744586249195,
+            "min": -0.11467274278402328,
+            "max": -0.04172177761793137,
+            "count": 379
+        },
+        "Kart.Reward.PbrsMeter.sum": {
+            "value": -0.7498769350349903,
+            "min": -2.9253610000014305,
+            "max": -0.057278163731098175,
+            "count": 379
+        },
+        "Kart.Reward.PbrsItem.mean": {
+            "value": -0.0026666720708211264,
+            "min": -0.006722235845194923,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.PbrsItem.sum": {
+            "value": -0.032000064849853516,
+            "min": -0.1210002452135086,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.PbrsRank.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.PbrsRank.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Knockout.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Knockout.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.SpinOut.mean": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.SpinOut.sum": {
+            "value": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "count": 379
+        },
+        "Kart.Reward.Total.mean": {
+            "value": -6.005315224329631,
+            "min": -7.8183576464653015,
+            "max": -1.6671211048960686,
+            "count": 379
+        },
+        "Kart.Reward.Total.sum": {
+            "value": -72.06378269195557,
+            "min": -159.64316654205322,
+            "max": -5.486549377441406,
+            "count": 379
+        },
+        "Kart.Environment.CumulativeReward.mean": {
+            "value": -6.0053158936401205,
+            "min": -7.818355018272996,
+            "max": -1.5369659662246704,
+            "count": 380
+        },
+        "Kart.Environment.CumulativeReward.sum": {
+            "value": -72.06379072368145,
+            "min": -157.4417220056057,
+            "max": -3.073931932449341,
+            "count": 380
+        },
+        "Kart.Policy.ExtrinsicReward.mean": {
+            "value": -6.0053158936401205,
+            "min": -7.818355018272996,
+            "max": -1.5369659662246704,
+            "count": 380
+        },
+        "Kart.Policy.ExtrinsicReward.sum": {
+            "value": -72.06379072368145,
+            "min": -157.4417220056057,
+            "max": -3.073931932449341,
+            "count": 380
+        },
+        "Kart.Kart.LapTime.mean": {
+            "value": 40.50596809387207,
+            "min": 31.317206382751465,
+            "max": 52.71007881164551,
+            "count": 369
+        },
+        "Kart.Kart.LapTime.sum": {
+            "value": 486.07161712646484,
+            "min": 34.800167083740234,
+            "max": 738.0265045166016,
+            "count": 369
+        },
+        "Kart.Kart.Place.mean": {
+            "value": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "count": 362
+        },
+        "Kart.Kart.Place.sum": {
+            "value": 10.0,
+            "min": 1.0,
+            "max": 19.0,
+            "count": 362
+        }
+    },
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1796637931",
+        "python_version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\.venv\\lib\\site-packages\\mlagents\\trainers\\learn.py C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\_kart496\\redesign_g995_s2\\resolved_config.yaml --run-id redesign_g995_s2 --seed 2 --results-dir C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results --base-port 5005 --time-scale 20.0 --torch-device cpu --timeout-wait 120 --env C:\\Users\\Josh\\Desktop\\PROJECT496_training\\Builds\\Training\\PROJECT496.exe --num-envs 4 --no-graphics",
+        "mlagents_version": "1.1.0",
+        "mlagents_envs_version": "1.1.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.2+cpu",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1796642837"
+    },
+    "total": 4906.001120999979,
+    "count": 1,
+    "self": 2.253447299997788,
+    "children": {
+        "run_training.setup": {
+            "total": 0.28530389996012673,
+            "count": 1,
+            "self": 0.28530389996012673
+        },
+        "TrainerController.start_learning": {
+            "total": 4903.462369800021,
+            "count": 1,
+            "self": 28.6959882156807,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 4.274368799990043,
+                    "count": 1,
+                    "self": 4.274368799990043
+                },
+                "TrainerController.advance": {
+                    "total": 4870.38844978431,
+                    "count": 754416,
+                    "self": 33.135714299278334,
+                    "children": {
+                        "env_step": {
+                            "total": 3617.3767997133546,
+                            "count": 754416,
+                            "self": 643.1701808087528,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 2962.386026846536,
+                                    "count": 1929410,
+                                    "self": 78.59606308495859,
+                                    "children": {
+                                        "TorchPolicy.evaluate": {
+                                            "total": 2883.7899637615774,
+                                            "count": 1928352,
+                                            "self": 2883.7899637615774
+                                        }
+                                    }
+                                },
+                                "workers": {
+                                    "total": 11.820592058065813,
+                                    "count": 754416,
+                                    "self": 0.0,
+                                    "children": {
+                                        "worker_root": {
+                                            "total": 19561.71045881178,
+                                            "count": 1929408,
+                                            "is_parallel": true,
+                                            "self": 16443.690405161702,
+                                            "children": {
+                                                "steps_from_proto": {
+                                                    "total": 0.005088500038255006,
+                                                    "count": 4,
+                                                    "is_parallel": true,
+                                                    "self": 0.003767200163565576,
+                                                    "children": {
+                                                        "_process_rank_one_or_two_observation": {
+                                                            "total": 0.00132129987468943,
+                                                            "count": 8,
+                                                            "is_parallel": true,
+                                                            "self": 0.00132129987468943
+                                                        }
+                                                    }
+                                                },
+                                                "UnityEnvironment.step": {
+                                                    "total": 3118.0149651500396,
+                                                    "count": 1929408,
+                                                    "is_parallel": true,
+                                                    "self": 159.79607739741914,
+                                                    "children": {
+                                                        "UnityEnvironment._generate_step_input": {
+                                                            "total": 123.52561569772661,
+                                                            "count": 1929408,
+                                                            "is_parallel": true,
+                                                            "self": 123.52561569772661
+                                                        },
+                                                        "communicator.exchange": {
+                                                            "total": 2401.1637560070376,
+                                                            "count": 1929408,
+                                                            "is_parallel": true,
+                                                            "self": 2401.1637560070376
+                                                        },
+                                                        "steps_from_proto": {
+                                                            "total": 433.5295160478563,
+                                                            "count": 1929408,
+                                                            "is_parallel": true,
+                                                            "self": 214.96461681835353,
+                                                            "children": {
+                                                                "_process_rank_one_or_two_observation": {
+                                                                    "total": 218.56489922950277,
+                                                                    "count": 3858816,
+                                                                    "is_parallel": true,
+                                                                    "self": 218.56489922950277
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "trainer_advance": {
+                            "total": 1219.8759357716772,
+                            "count": 754416,
+                            "self": 19.665716824296396,
+                            "children": {
+                                "process_trajectory": {
+                                    "total": 209.5456718475907,
+                                    "count": 754416,
+                                    "self": 191.4154655477032,
+                                    "children": {
+                                        "RLTrainer._checkpoint": {
+                                            "total": 18.130206299887504,
+                                            "count": 160,
+                                            "self": 18.130206299887504
+                                        }
+                                    }
+                                },
+                                "_update_policy": {
+                                    "total": 990.6645470997901,
+                                    "count": 193,
+                                    "self": 414.57929370127385,
+                                    "children": {
+                                        "TorchPPOOptimizer.update": {
+                                            "total": 576.0852533985162,
+                                            "count": 11628,
+                                            "self": 576.0852533985162
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 9.00006853044033e-07,
+                    "count": 1,
+                    "self": 9.00006853044033e-07
+                },
+                "TrainerController._save_models": {
+                    "total": 0.10356210003374144,
+                    "count": 1,
+                    "self": 0.0007528000278398395,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.1028093000059016,
+                            "count": 1,
+                            "self": 0.1028093000059016
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

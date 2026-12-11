@@ -1,0 +1,1490 @@
+{
+    "stage": {
+        "lesson_num": 3
+    },
+    "reward_mode": {
+        "lesson_num": 0
+    },
+    "gamma": {
+        "lesson_num": 0
+    },
+    "num_areas": {
+        "lesson_num": 0
+    },
+    "paint_charge": {
+        "lesson_num": 0
+    },
+    "paint_cliff": {
+        "lesson_num": 0
+    },
+    "paint_jump": {
+        "lesson_num": 0
+    },
+    "Kart": {
+        "checkpoints": [
+            {
+                "steps": 24832,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-24832.onnx",
+                "reward": null,
+                "creation_time": 1796585269.8774977,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-24832.pt"
+                ]
+            },
+            {
+                "steps": 49952,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-49952.onnx",
+                "reward": null,
+                "creation_time": 1796585282.4519033,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-49952.pt"
+                ]
+            },
+            {
+                "steps": 74896,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-74896.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585295.923546,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-74896.pt"
+                ]
+            },
+            {
+                "steps": 99872,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-99872.onnx",
+                "reward": null,
+                "creation_time": 1796585309.4386318,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-99872.pt"
+                ]
+            },
+            {
+                "steps": 124960,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-124960.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585321.556459,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-124960.pt"
+                ]
+            },
+            {
+                "steps": 149792,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-149792.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585334.2530875,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-149792.pt"
+                ]
+            },
+            {
+                "steps": 174880,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-174880.onnx",
+                "reward": null,
+                "creation_time": 1796585352.0802448,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-174880.pt"
+                ]
+            },
+            {
+                "steps": 199968,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-199968.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585363.9807122,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-199968.pt"
+                ]
+            },
+            {
+                "steps": 224800,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-224800.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585376.1749852,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-224800.pt"
+                ]
+            },
+            {
+                "steps": 249888,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-249888.onnx",
+                "reward": null,
+                "creation_time": 1796585387.882157,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-249888.pt"
+                ]
+            },
+            {
+                "steps": 274848,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-274848.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585399.6091962,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-274848.pt"
+                ]
+            },
+            {
+                "steps": 299808,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-299808.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585411.1537428,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-299808.pt"
+                ]
+            },
+            {
+                "steps": 324896,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-324896.onnx",
+                "reward": null,
+                "creation_time": 1796585427.2944784,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-324896.pt"
+                ]
+            },
+            {
+                "steps": 349984,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-349984.onnx",
+                "reward": null,
+                "creation_time": 1796585439.1110299,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-349984.pt"
+                ]
+            },
+            {
+                "steps": 374816,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-374816.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585450.918058,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-374816.pt"
+                ]
+            },
+            {
+                "steps": 399904,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-399904.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585463.10357,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-399904.pt"
+                ]
+            },
+            {
+                "steps": 424992,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-424992.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585475.1005332,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-424992.pt"
+                ]
+            },
+            {
+                "steps": 449824,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-449824.onnx",
+                "reward": null,
+                "creation_time": 1796585492.1296115,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-449824.pt"
+                ]
+            },
+            {
+                "steps": 474992,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-474992.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585502.9891107,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-474992.pt"
+                ]
+            },
+            {
+                "steps": 499744,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-499744.onnx",
+                "reward": null,
+                "creation_time": 1796585514.741632,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-499744.pt"
+                ]
+            },
+            {
+                "steps": 524832,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-524832.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585527.5193622,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-524832.pt"
+                ]
+            },
+            {
+                "steps": 549920,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-549920.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585540.1609433,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-549920.pt"
+                ]
+            },
+            {
+                "steps": 574752,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-574752.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585552.1140928,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-574752.pt"
+                ]
+            },
+            {
+                "steps": 599968,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-599968.onnx",
+                "reward": null,
+                "creation_time": 1796585568.9915903,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-599968.pt"
+                ]
+            },
+            {
+                "steps": 624800,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-624800.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585581.8225448,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-624800.pt"
+                ]
+            },
+            {
+                "steps": 649760,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-649760.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585593.3237002,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-649760.pt"
+                ]
+            },
+            {
+                "steps": 674976,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-674976.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585605.9494328,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-674976.pt"
+                ]
+            },
+            {
+                "steps": 699808,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-699808.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585618.0267944,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-699808.pt"
+                ]
+            },
+            {
+                "steps": 724768,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-724768.onnx",
+                "reward": null,
+                "creation_time": 1796585633.8698285,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-724768.pt"
+                ]
+            },
+            {
+                "steps": 749984,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-749984.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585647.0810115,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-749984.pt"
+                ]
+            },
+            {
+                "steps": 774816,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-774816.onnx",
+                "reward": null,
+                "creation_time": 1796585658.9830172,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-774816.pt"
+                ]
+            },
+            {
+                "steps": 799904,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-799904.onnx",
+                "reward": null,
+                "creation_time": 1796585669.7341957,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-799904.pt"
+                ]
+            },
+            {
+                "steps": 824864,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-824864.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585683.8103704,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-824864.pt"
+                ]
+            },
+            {
+                "steps": 849824,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-849824.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585695.8465405,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-849824.pt"
+                ]
+            },
+            {
+                "steps": 874912,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-874912.onnx",
+                "reward": null,
+                "creation_time": 1796585712.0140438,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-874912.pt"
+                ]
+            },
+            {
+                "steps": 899872,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-899872.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585723.5841343,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-899872.pt"
+                ]
+            },
+            {
+                "steps": 924832,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-924832.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585735.775703,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-924832.pt"
+                ]
+            },
+            {
+                "steps": 949840,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-949840.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585747.4654744,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-949840.pt"
+                ]
+            },
+            {
+                "steps": 974880,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-974880.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585760.1460283,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-974880.pt"
+                ]
+            },
+            {
+                "steps": 999968,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-999968.onnx",
+                "reward": null,
+                "creation_time": 1796585776.6033728,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-999968.pt"
+                ]
+            },
+            {
+                "steps": 1024934,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1024934.onnx",
+                "reward": -2.18080559041765,
+                "creation_time": 1796585788.8769896,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1024934.pt"
+                ]
+            },
+            {
+                "steps": 1049855,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1049855.onnx",
+                "reward": -10.667807459831238,
+                "creation_time": 1796585805.5289292,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1049855.pt"
+                ]
+            },
+            {
+                "steps": 1074892,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1074892.onnx",
+                "reward": -2.365713220089674,
+                "creation_time": 1796585820.2401624,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1074892.pt"
+                ]
+            },
+            {
+                "steps": 1099980,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1099980.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585836.4199011,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1099980.pt"
+                ]
+            },
+            {
+                "steps": 1124857,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1124857.onnx",
+                "reward": -2.095905963154066,
+                "creation_time": 1796585852.7250187,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1124857.pt"
+                ]
+            },
+            {
+                "steps": 1149882,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1149882.onnx",
+                "reward": -3.165324419736862,
+                "creation_time": 1796585877.8380961,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1149882.pt"
+                ]
+            },
+            {
+                "steps": 1174932,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1174932.onnx",
+                "reward": -2.96585499048233,
+                "creation_time": 1796585900.774405,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1174932.pt"
+                ]
+            },
+            {
+                "steps": 1199917,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1199917.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585922.7242808,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1199917.pt"
+                ]
+            },
+            {
+                "steps": 1224952,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1224952.onnx",
+                "reward": -2.44893858730793,
+                "creation_time": 1796585945.5053782,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1224952.pt"
+                ]
+            },
+            {
+                "steps": 1249877,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1249877.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585971.9139712,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1249877.pt"
+                ]
+            },
+            {
+                "steps": 1274952,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1274952.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796585993.7611692,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1274952.pt"
+                ]
+            },
+            {
+                "steps": 1299889,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1299889.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586016.6806114,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1299889.pt"
+                ]
+            },
+            {
+                "steps": 1324749,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1324749.onnx",
+                "reward": -2.082906849682331,
+                "creation_time": 1796586037.72163,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1324749.pt"
+                ]
+            },
+            {
+                "steps": 1349998,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1349998.onnx",
+                "reward": -2.8088018578641556,
+                "creation_time": 1796586061.3921142,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1349998.pt"
+                ]
+            },
+            {
+                "steps": 1374873,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1374873.onnx",
+                "reward": -5.614459373056889,
+                "creation_time": 1796586086.6660526,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1374873.pt"
+                ]
+            },
+            {
+                "steps": 1399840,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1399840.onnx",
+                "reward": -3.1624923199415207,
+                "creation_time": 1796586109.7695,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1399840.pt"
+                ]
+            },
+            {
+                "steps": 1424861,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1424861.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586132.697912,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1424861.pt"
+                ]
+            },
+            {
+                "steps": 1449757,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1449757.onnx",
+                "reward": -3.3562913160113728,
+                "creation_time": 1796586156.767277,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1449757.pt"
+                ]
+            },
+            {
+                "steps": 1474919,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1474919.onnx",
+                "reward": -2.352702956646681,
+                "creation_time": 1796586179.3325527,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1474919.pt"
+                ]
+            },
+            {
+                "steps": 1499831,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1499831.onnx",
+                "reward": -4.396008570988973,
+                "creation_time": 1796586206.6073542,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1499831.pt"
+                ]
+            },
+            {
+                "steps": 1524992,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1524992.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586229.589983,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1524992.pt"
+                ]
+            },
+            {
+                "steps": 1549792,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1549792.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586252.4146242,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1549792.pt"
+                ]
+            },
+            {
+                "steps": 1574763,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1574763.onnx",
+                "reward": -1.6646809154435207,
+                "creation_time": 1796586275.836203,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1574763.pt"
+                ]
+            },
+            {
+                "steps": 1599757,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1599757.onnx",
+                "reward": -3.060535910098176,
+                "creation_time": 1796586301.711595,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1599757.pt"
+                ]
+            },
+            {
+                "steps": 1624826,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1624826.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586331.8612645,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1624826.pt"
+                ]
+            },
+            {
+                "steps": 1649770,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1649770.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586358.5975664,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1649770.pt"
+                ]
+            },
+            {
+                "steps": 1674890,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1674890.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586384.2094285,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1674890.pt"
+                ]
+            },
+            {
+                "steps": 1699792,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1699792.onnx",
+                "reward": -2.1207075729966163,
+                "creation_time": 1796586410.7615817,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1699792.pt"
+                ]
+            },
+            {
+                "steps": 1724842,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1724842.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586443.2653248,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1724842.pt"
+                ]
+            },
+            {
+                "steps": 1749750,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1749750.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586469.9981735,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1749750.pt"
+                ]
+            },
+            {
+                "steps": 1774774,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1774774.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586508.64621,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1774774.pt"
+                ]
+            },
+            {
+                "steps": 1799990,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1799990.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586562.912391,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1799990.pt"
+                ]
+            },
+            {
+                "steps": 1824758,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1824758.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586614.1500404,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1824758.pt"
+                ]
+            },
+            {
+                "steps": 1849761,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1849761.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586673.1487699,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1849761.pt"
+                ]
+            },
+            {
+                "steps": 1874865,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1874865.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586725.2235298,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1874865.pt"
+                ]
+            },
+            {
+                "steps": 1899745,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1899745.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586772.5960805,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1899745.pt"
+                ]
+            },
+            {
+                "steps": 1924757,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1924757.onnx",
+                "reward": -2.0124388995269933,
+                "creation_time": 1796586822.4080353,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1924757.pt"
+                ]
+            },
+            {
+                "steps": 1949964,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1949964.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796586877.642315,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1949964.pt"
+                ]
+            },
+            {
+                "steps": 1974844,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1974844.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587153.1721659,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1974844.pt"
+                ]
+            },
+            {
+                "steps": 1999836,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1999836.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587205.0510514,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-1999836.pt"
+                ]
+            },
+            {
+                "steps": 2024796,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2024796.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587257.609003,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2024796.pt"
+                ]
+            },
+            {
+                "steps": 2049932,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2049932.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587312.9292202,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2049932.pt"
+                ]
+            },
+            {
+                "steps": 2074908,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2074908.onnx",
+                "reward": null,
+                "creation_time": 1796587376.3676014,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2074908.pt"
+                ]
+            },
+            {
+                "steps": 2099884,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2099884.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587429.0249252,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2099884.pt"
+                ]
+            },
+            {
+                "steps": 2124764,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2124764.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587480.6391442,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2124764.pt"
+                ]
+            },
+            {
+                "steps": 2149747,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2149747.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587531.5641742,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2149747.pt"
+                ]
+            },
+            {
+                "steps": 2174883,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2174883.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587585.8963358,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2174883.pt"
+                ]
+            },
+            {
+                "steps": 2199747,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2199747.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587645.1696148,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2199747.pt"
+                ]
+            },
+            {
+                "steps": 2224755,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2224755.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587697.05713,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2224755.pt"
+                ]
+            },
+            {
+                "steps": 2249891,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2249891.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587749.1979017,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2249891.pt"
+                ]
+            },
+            {
+                "steps": 2274915,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2274915.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587799.5060308,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2274915.pt"
+                ]
+            },
+            {
+                "steps": 2299747,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2299747.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587851.754258,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2299747.pt"
+                ]
+            },
+            {
+                "steps": 2324963,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2324963.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587914.1567583,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2324963.pt"
+                ]
+            },
+            {
+                "steps": 2349987,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2349987.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796587974.4130862,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2349987.pt"
+                ]
+            },
+            {
+                "steps": 2374947,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2374947.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588036.5140324,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2374947.pt"
+                ]
+            },
+            {
+                "steps": 2399891,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2399891.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588096.2585266,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2399891.pt"
+                ]
+            },
+            {
+                "steps": 2424979,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2424979.onnx",
+                "reward": null,
+                "creation_time": 1796588162.7735283,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2424979.pt"
+                ]
+            },
+            {
+                "steps": 2449779,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2449779.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588221.3789892,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2449779.pt"
+                ]
+            },
+            {
+                "steps": 2474773,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2474773.onnx",
+                "reward": -2.2243064178360834,
+                "creation_time": 1796588279.7605314,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2474773.pt"
+                ]
+            },
+            {
+                "steps": 2499973,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2499973.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588337.2164667,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2499973.pt"
+                ]
+            },
+            {
+                "steps": 2524853,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2524853.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588393.384902,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2524853.pt"
+                ]
+            },
+            {
+                "steps": 2549781,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2549781.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588461.3259895,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2549781.pt"
+                ]
+            },
+            {
+                "steps": 2574901,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2574901.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588520.4818304,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2574901.pt"
+                ]
+            },
+            {
+                "steps": 2599765,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2599765.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588576.89537,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2599765.pt"
+                ]
+            },
+            {
+                "steps": 2624965,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2624965.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588616.1222765,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2624965.pt"
+                ]
+            },
+            {
+                "steps": 2649877,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2649877.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588648.5941303,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2649877.pt"
+                ]
+            },
+            {
+                "steps": 2674853,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2674853.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588686.7066681,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2674853.pt"
+                ]
+            },
+            {
+                "steps": 2699877,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2699877.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588717.8681197,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2699877.pt"
+                ]
+            },
+            {
+                "steps": 2724965,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2724965.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588749.8275557,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2724965.pt"
+                ]
+            },
+            {
+                "steps": 2749941,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2749941.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588782.4652135,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2749941.pt"
+                ]
+            },
+            {
+                "steps": 2774869,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2774869.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588814.1207454,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2774869.pt"
+                ]
+            },
+            {
+                "steps": 2799893,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2799893.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588854.439723,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2799893.pt"
+                ]
+            },
+            {
+                "steps": 2824757,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2824757.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588887.8369079,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2824757.pt"
+                ]
+            },
+            {
+                "steps": 2849797,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2849797.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796588920.729249,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2849797.pt"
+                ]
+            },
+            {
+                "steps": 2874980,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2874980.onnx",
+                "reward": -1.8777248529451234,
+                "creation_time": 1796588954.8377106,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2874980.pt"
+                ]
+            },
+            {
+                "steps": 2899748,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2899748.onnx",
+                "reward": null,
+                "creation_time": 1796588990.6103778,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2899748.pt"
+                ]
+            },
+            {
+                "steps": 2924964,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2924964.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589023.622736,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2924964.pt"
+                ]
+            },
+            {
+                "steps": 2949796,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2949796.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589056.1365285,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2949796.pt"
+                ]
+            },
+            {
+                "steps": 2974852,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2974852.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589089.6994388,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2974852.pt"
+                ]
+            },
+            {
+                "steps": 2999860,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2999860.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589120.95495,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-2999860.pt"
+                ]
+            },
+            {
+                "steps": 3024980,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3024980.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589156.9896388,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3024980.pt"
+                ]
+            },
+            {
+                "steps": 3049780,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3049780.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589177.9083083,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3049780.pt"
+                ]
+            },
+            {
+                "steps": 3074948,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3074948.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589197.307423,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3074948.pt"
+                ]
+            },
+            {
+                "steps": 3099892,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3099892.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589217.611736,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3099892.pt"
+                ]
+            },
+            {
+                "steps": 3124932,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3124932.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589237.0190084,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3124932.pt"
+                ]
+            },
+            {
+                "steps": 3149956,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3149956.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589260.7185838,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3149956.pt"
+                ]
+            },
+            {
+                "steps": 3174980,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3174980.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589281.056964,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3174980.pt"
+                ]
+            },
+            {
+                "steps": 3199924,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3199924.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589301.430193,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3199924.pt"
+                ]
+            },
+            {
+                "steps": 3224964,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3224964.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589321.1876712,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3224964.pt"
+                ]
+            },
+            {
+                "steps": 3249892,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3249892.onnx",
+                "reward": null,
+                "creation_time": 1796589345.7437587,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3249892.pt"
+                ]
+            },
+            {
+                "steps": 3274836,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3274836.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589365.8161364,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3274836.pt"
+                ]
+            },
+            {
+                "steps": 3299972,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3299972.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589386.1861944,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3299972.pt"
+                ]
+            },
+            {
+                "steps": 3324964,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3324964.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589407.125953,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3324964.pt"
+                ]
+            },
+            {
+                "steps": 3349924,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3349924.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589427.4348364,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3349924.pt"
+                ]
+            },
+            {
+                "steps": 3374804,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3374804.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589450.6892338,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3374804.pt"
+                ]
+            },
+            {
+                "steps": 3399972,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3399972.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589470.5190165,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3399972.pt"
+                ]
+            },
+            {
+                "steps": 3424836,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3424836.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589490.2532835,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3424836.pt"
+                ]
+            },
+            {
+                "steps": 3449892,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3449892.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589509.8993275,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3449892.pt"
+                ]
+            },
+            {
+                "steps": 3474964,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3474964.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589530.3172116,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3474964.pt"
+                ]
+            },
+            {
+                "steps": 3499924,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3499924.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589554.732897,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3499924.pt"
+                ]
+            },
+            {
+                "steps": 3524964,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3524964.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589574.0116298,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3524964.pt"
+                ]
+            },
+            {
+                "steps": 3549892,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3549892.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589593.5632195,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3549892.pt"
+                ]
+            },
+            {
+                "steps": 3574836,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3574836.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589613.4823997,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3574836.pt"
+                ]
+            },
+            {
+                "steps": 3599892,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3599892.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589632.5055428,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3599892.pt"
+                ]
+            },
+            {
+                "steps": 3624884,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3624884.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589656.2689805,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3624884.pt"
+                ]
+            },
+            {
+                "steps": 3649748,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3649748.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589676.3946831,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3649748.pt"
+                ]
+            },
+            {
+                "steps": 3674868,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3674868.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589695.7484317,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3674868.pt"
+                ]
+            },
+            {
+                "steps": 3699908,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3699908.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589715.9121773,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3699908.pt"
+                ]
+            },
+            {
+                "steps": 3724836,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3724836.onnx",
+                "reward": null,
+                "creation_time": 1796589739.5638382,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3724836.pt"
+                ]
+            },
+            {
+                "steps": 3749866,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3749866.onnx",
+                "reward": -2.469530407871519,
+                "creation_time": 1796589758.5565693,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3749866.pt"
+                ]
+            },
+            {
+                "steps": 3774986,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3774986.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589778.0409591,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3774986.pt"
+                ]
+            },
+            {
+                "steps": 3799930,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3799930.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589797.629655,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3799930.pt"
+                ]
+            },
+            {
+                "steps": 3824778,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3824778.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589817.6294172,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3824778.pt"
+                ]
+            },
+            {
+                "steps": 3849818,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3849818.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589841.3878345,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3849818.pt"
+                ]
+            },
+            {
+                "steps": 3874938,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3874938.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589860.6305933,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3874938.pt"
+                ]
+            },
+            {
+                "steps": 3899866,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3899866.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589880.1023574,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3899866.pt"
+                ]
+            },
+            {
+                "steps": 3924826,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3924826.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589899.7179613,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3924826.pt"
+                ]
+            },
+            {
+                "steps": 3949834,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3949834.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589919.3782926,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3949834.pt"
+                ]
+            },
+            {
+                "steps": 3974954,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3974954.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589943.2409136,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3974954.pt"
+                ]
+            },
+            {
+                "steps": 3999994,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3999994.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589962.6059427,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-3999994.pt"
+                ]
+            },
+            {
+                "steps": 4000250,
+                "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-4000250.onnx",
+                "reward": -1.2001187354326248,
+                "creation_time": 1796589962.6787891,
+                "auxillary_file_paths": [
+                    "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-4000250.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 4000250,
+            "file_path": "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart.onnx",
+            "reward": -1.2001187354326248,
+            "creation_time": 1796589962.6787891,
+            "auxillary_file_paths": [
+                "C:\\Users\\jpcarlson\\Documents\\Unity\\PROJECT496\\python\\results\\headline_sparse_s1\\Kart\\Kart-4000250.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

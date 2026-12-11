@@ -1,0 +1,281 @@
+{
+  "collapse": {
+    "pbrs_at_1M": 87.2,
+    "pbrs_after_2M": 0.16,
+    "naive_after_2M": 99.5
+  },
+  "diagnostics_after_2M": {
+    "(a) naive": 24.5,
+    "(a) pbrs": 3.14,
+    "(b) naive": 0.33,
+    "(b) pbrs": 0.81,
+    "(c) naive": 64.38,
+    "(c) pbrs": 119.36,
+    "(d) naive": 4.16,
+    "(d) pbrs": 4.66
+  },
+  "horizon": {
+    "0.99": {
+      "horizon_s": 10,
+      "weight_lap": 0.04,
+      "weight_fall_2s": 0.818
+    },
+    "0.995": {
+      "horizon_s": 20,
+      "weight_lap": 0.201,
+      "weight_fall_2s": 0.905
+    },
+    "0.998": {
+      "horizon_s": 50,
+      "weight_lap": 0.527,
+      "weight_fall_2s": 0.961
+    }
+  },
+  "solo_pooled": {
+    "naive": {
+      "finished": 150,
+      "n": 150,
+      "wilson95": [
+        97.5,
+        100.0
+      ]
+    },
+    "pbrs": {
+      "finished": 101,
+      "n": 150,
+      "wilson95": [
+        59.5,
+        74.3
+      ]
+    },
+    "fisher_p": 3.214070889019964e-17
+  },
+  "median_best_lap": {
+    "naive": {
+      "circuit": 25.8,
+      "delta": 24.5,
+      "esses": 30.9,
+      "hook": 27.7,
+      "kidney": 24.8
+    },
+    "pbrs": {
+      "circuit": 26.0,
+      "delta": 25.6,
+      "esses": 31.5,
+      "hook": 28.4,
+      "kidney": 26.0
+    }
+  },
+  "exploit": {
+    "early": {
+      "Lap": 9.28,
+      "Progress": 3.08,
+      "Item": 0.61,
+      "Place": 0.22,
+      "Overtake": 1.61,
+      "Time": -0.68,
+      "Wall": -0.21,
+      "Elimination": -0.18
+    },
+    "late": {
+      "Lap": 9.44,
+      "Progress": 3.12,
+      "Item": 0.9,
+      "Place": 0.45,
+      "Overtake": 10.07,
+      "Time": -0.67,
+      "Wall": -0.24,
+      "Elimination": -0.13
+    },
+    "net_early": 13.73,
+    "net_late": 22.94,
+    "gain": 9.22,
+    "overtake_gain": 8.47,
+    "overtake_share": 0.919
+  },
+  "exploit3": {
+    "early": {
+      "Lap": 9.31,
+      "Progress": 3.1,
+      "Item": 0.87,
+      "Place": 0.32,
+      "Overtake": 1.79,
+      "Time": -0.68,
+      "Wall": -0.27,
+      "Elimination": -0.16
+    },
+    "late": {
+      "Lap": 9.48,
+      "Progress": 3.13,
+      "Item": 1.07,
+      "Place": 0.57,
+      "Overtake": 11.57,
+      "Time": -0.66,
+      "Wall": -0.33,
+      "Elimination": -0.11
+    },
+    "net_early": 14.29,
+    "net_late": 24.71,
+    "gain": 10.42,
+    "overtake_gain": 9.77,
+    "overtake_share": 0.938
+  },
+  "selfplay_train": {
+    "(a) naive": [
+      72.83,
+      95.64
+    ],
+    "(a) pbrs": [
+      84.24,
+      7.03
+    ],
+    "(b) naive": [
+      19.42,
+      28.94
+    ],
+    "(b) pbrs": [
+      17.74,
+      2.24
+    ],
+    "(c) naive": [
+      3.94,
+      3.55
+    ],
+    "(c) pbrs": [
+      4.4,
+      4.61
+    ]
+  },
+  "passes3": {
+    "final_naive": {
+      "mean": 1.73,
+      "n": 90
+    },
+    "rivals_naive": {
+      "mean": 31.37,
+      "n": 90
+    },
+    "final_pbrs": {
+      "mean": 1.63,
+      "n": 90
+    },
+    "rivals_pbrs": {
+      "mean": 1.8,
+      "n": 90
+    }
+  },
+  "wins3": {
+    "final_naive": {
+      "wins": 79,
+      "n": 90,
+      "rate": 87.8,
+      "seeds": [
+        90.0,
+        93.3,
+        80.0
+      ]
+    },
+    "final_pbrs": {
+      "wins": 55,
+      "n": 90,
+      "rate": 61.1,
+      "seeds": [
+        36.7,
+        73.3,
+        73.3
+      ]
+    },
+    "rivals_naive": {
+      "wins": 61,
+      "n": 90,
+      "rate": 67.8,
+      "seeds": [
+        70.0,
+        80.0,
+        53.3
+      ]
+    },
+    "rivals_pbrs": {
+      "wins": 67,
+      "n": 90,
+      "rate": 74.4,
+      "seeds": [
+        86.7,
+        76.7,
+        60.0
+      ]
+    }
+  },
+  "unlearn_timeline": {
+    "naive": {
+      "end_of_rivals": 12.48,
+      "end_of_fights": 0.72
+    },
+    "pbrs": {
+      "end_of_rivals": 0.7,
+      "end_of_fights": 1.07
+    }
+  },
+  "fight_wins": {
+    "final_naive": {
+      "wins": 79,
+      "n": 90,
+      "rate": 87.8,
+      "seeds": [
+        83.3,
+        93.3,
+        86.7
+      ]
+    },
+    "final_pbrs": {
+      "wins": 51,
+      "n": 90,
+      "rate": 56.7,
+      "seeds": [
+        30.0,
+        66.7,
+        73.3
+      ]
+    },
+    "rivals_naive": {
+      "wins": 48,
+      "n": 90,
+      "rate": 53.3,
+      "seeds": [
+        40.0,
+        63.3,
+        56.7
+      ]
+    },
+    "rivals_pbrs": {
+      "wins": 63,
+      "n": 90,
+      "rate": 70.0,
+      "seeds": [
+        73.3,
+        86.7,
+        50.0
+      ]
+    },
+    "fights_naive": {
+      "wins": 67,
+      "n": 90,
+      "rate": 74.4,
+      "seeds": [
+        73.3,
+        60.0,
+        90.0
+      ]
+    },
+    "fights_pbrs": {
+      "wins": 26,
+      "n": 90,
+      "rate": 28.9,
+      "seeds": [
+        30.0,
+        6.7,
+        50.0
+      ]
+    }
+  }
+}

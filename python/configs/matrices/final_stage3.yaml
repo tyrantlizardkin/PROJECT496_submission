@@ -1,0 +1,43 @@
+# FINAL COMPARISON (2026-12-08): naive vs pbrs, retrained from scratch, 3 seeds each.
+#
+# What changed from every earlier set:
+#   - The wall penalty (-0.05/s) is now a base term: naive AND pbrs pay it. Before, only naive
+#     did, so crawling along a wall was free for pbrs and the comparison changed two things.
+#   - HOOK joined the training mix: 5 circuits. num_areas 10 so each circuit gets 2 of the 10
+#     areas in every Unity process. A new circuit (added after HOOK) is the held-out test.
+#   - Base reward = the lap5 winner of the redesign screen: lap bonus 5, fall -2, gamma 0.99.
+#   - The build has the 12-07 gameplay changes (bumps, idle steer, slide-angle drift cost,
+#     drift entry steer, drift commitment), so these runs are NOT comparable to tracks_*,
+#     tracksf2_* or redesign_*; those stay as the development history.
+#
+# Six runs, 4M steps each (about 1.4 h per run, two at a time):
+#   python -m kart496.run_experiments configs/matrices/final_stage3.yaml --env build --num-envs 4 --parallel-runs 2
+name: final
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 4000000
+  seeds: [1, 2, 3]
+  env_params:
+    track: mix
+    num_areas: 10
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    r_lap_bonus: 5.0
+    r_elimination_penalty: -2.0
+    gamma: 0.99
+  curriculum:
+    parameter: stage
+    measure: progress
+    signal_smoothing: false
+    min_lesson_length: 0
+    lessons:
+      - {value: 0, threshold: 0.10}
+      - {value: 1, threshold: 0.25}
+      - {value: 2, threshold: 0.50}
+      - {value: 3}
+runs:
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}
+  - name: naive
+    env_params: {reward_mode: naive_dense}

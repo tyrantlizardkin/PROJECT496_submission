@@ -1,0 +1,48 @@
+# MAIN EXPERIMENT (Dec 2026): reward shaping on four circuits, tested on a fifth.
+#
+#   naive   per-event bonuses (progress, charge zone, item pickups) -> farmable
+#   pbrs    potential-based shaping -> dense but not farmable
+#
+# Same curriculum, budget and hyperparameters as headline_stage3.yaml, except the
+# environment: "track: mix" spreads the four training circuits (CIRCUIT, KIDNEY,
+# ESSES, DELTA) over the 8 areas, two areas each, so every policy learns to drive
+# four different layouts. HOOK is held out: no run ever sees it in training; it is
+# used afterwards to test whether a policy can drive a circuit it has never seen:
+#
+#   python -m kart496.run_experiments configs/matrices/tracks_stage3.yaml --env build
+#   python -m kart496.evaluate --suite configs/eval/tracks_generalization.yaml
+#
+# Sparse is not part of this matrix: headline_sparse_s1 (one circuit, 4M steps)
+# never completed a lap, so with no reward signal it cannot learn here either. It is
+# reported on its own, not compared with these runs.
+#
+# Run ids: tracks_naive_s1 ... tracks_pbrs_s3 (6 runs).
+
+name: tracks
+
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 4000000
+  seeds: [1, 2, 3]
+  env_params:
+    track: mix
+    num_areas: 8
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+  curriculum:
+    parameter: stage
+    measure: progress            # fixed step shares, identical for both reward modes
+    signal_smoothing: false
+    min_lesson_length: 0
+    lessons:
+      - {value: 0, threshold: 0.10}    # stage 0 for the first 10% of the budget
+      - {value: 1, threshold: 0.25}    # stage 1 until 25%
+      - {value: 2, threshold: 0.50}    # stage 2 until 50%
+      - {value: 3}                     # stage 3 for the second half
+
+runs:
+  - name: naive
+    env_params: {reward_mode: naive_dense}
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}

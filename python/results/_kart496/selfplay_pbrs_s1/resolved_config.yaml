@@ -1,0 +1,66 @@
+behaviors:
+  Kart:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 20480
+      learning_rate: 0.0003
+      learning_rate_schedule: constant
+      beta: 0.005
+      beta_schedule: constant
+      epsilon: 0.2
+      epsilon_schedule: constant
+      lambd: 0.95
+      num_epoch: 3
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    time_horizon: 256
+    max_steps: 2000000
+    summary_freq: 10000
+    checkpoint_interval: 25000
+    keep_checkpoints: 200
+    threaded: false
+    self_play:
+      save_steps: 50000
+      team_change: 200000
+      swap_steps: 10000
+      window: 10
+      play_against_latest_model_ratio: 0.5
+      initial_elo: 1200.0
+environment_parameters:
+  stage: 5.0
+  reward_mode: 2.0
+  gamma: 0.99
+  num_areas: 5.0
+  track: -1.0
+  laps_per_episode: 3.0
+  episode_time_limit: 150.0
+  paint_charge: 0.0
+  paint_cliff: 0.0
+  paint_jump: 0.0
+  item_weight_boost: 0.5
+  item_weight_shot: 1.0
+  item_weight_pulse: 1.0
+  r_lap_bonus: 5.0
+  r_elimination_penalty: -2.0
+  r_overtake: 0.0
+  r_knockout: 5.0
+  r_spin_out: 0.3
+  knockout_window: 5.0
+engine_settings:
+  time_scale: 20.0
+  no_graphics: true
+torch_settings:
+  device: cpu
+env_settings:
+  env_path: C:\Users\Josh\Desktop\PROJECT496_training\Builds\Training\PROJECT496.exe
+  num_envs: 4
+  base_port: 5019
+  seed: 1
+  timeout_wait: 120

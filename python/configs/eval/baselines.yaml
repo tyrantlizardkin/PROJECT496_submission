@@ -1,0 +1,19 @@
+# Evaluation suite: the two baselines, random and scripted, measured with the same metrics
+# as the trained models on stage 3.
+#
+#   python -m kart496.evaluate --suite configs/eval/baselines.yaml --env build
+#
+# Each entry is one evaluation (Unity is started once per entry). "policy" is
+# random | scripted | onnx:<path>; paths are relative to python/.
+
+defaults:
+  stage: "3"
+  reward_mode: naive_dense     # only affects the logged reward terms, not behaviour
+  episodes: 20
+  laps: 2
+
+entries:
+  - policy: random
+    label: random
+  - policy: scripted
+    label: scripted

@@ -1,0 +1,43 @@
+# FIGHTS (2026-12-08): a fine-tune of the rival-trained bots (rivals_4a.yaml) against the
+# three scripted rivals, set up so encounters happen and attacking pays:
+#   - 4 laps, 150 s limit: the bots lap ~28 s, the rivals ~41 s, so a bot laps them and meets
+#     them again instead of racing alone after the first half-lap (2 laps until now).
+#   - Weapons more often: a cache gives SHOT or PULSE 4 times in 5 (1 in 3 before), BOOST 1 in 5.
+#   - Knockout +5 (was +2), window 5 s (was 3). A rival that falls is out of the race, so this
+#     is capped at 3 per race and cannot be farmed. Spin-out stays +0.3: it CAN be farmed by
+#     ramming the same car again and again, so it is kept small.
+#   - Overtake bonus off (naive farmed it: ~30 passes per race in rivals_naive_s1).
+# Starts from rivals_<mode>_s<seed>, which must be complete.
+#
+#   python -m kart496.run_experiments configs/matrices/fights_4a.yaml --env build --num-envs 4 --parallel-runs 2 --seeds 1
+name: fights
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 3000000
+  seeds: [1, 2, 3]
+  env_params:
+    stage: 4a
+    track: mix
+    num_areas: 5
+    laps_per_episode: 4
+    episode_time_limit: 150
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    item_weight_boost: 0.5
+    item_weight_shot: 1.0
+    item_weight_pulse: 1.0
+    r_lap_bonus: 5.0
+    r_elimination_penalty: -2.0
+    r_overtake: 0.0
+    r_knockout: 5.0
+    r_spin_out: 0.3
+    knockout_window: 5.0
+    gamma: 0.99
+runs:
+  - name: naive
+    env_params: {reward_mode: naive_dense}
+    initialize_from: rivals_naive_s{seed}
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}
+    initialize_from: rivals_pbrs_s{seed}

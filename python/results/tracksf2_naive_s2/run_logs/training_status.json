@@ -1,0 +1,1496 @@
+{
+    "stage": {
+        "lesson_num": 3
+    },
+    "reward_mode": {
+        "lesson_num": 0
+    },
+    "gamma": {
+        "lesson_num": 0
+    },
+    "num_areas": {
+        "lesson_num": 0
+    },
+    "track": {
+        "lesson_num": 0
+    },
+    "paint_charge": {
+        "lesson_num": 0
+    },
+    "paint_cliff": {
+        "lesson_num": 0
+    },
+    "paint_jump": {
+        "lesson_num": 0
+    },
+    "r_elimination_penalty": {
+        "lesson_num": 0
+    },
+    "Kart": {
+        "checkpoints": [
+            {
+                "steps": 24832,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-24832.onnx",
+                "reward": null,
+                "creation_time": 1796616762.7607243,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-24832.pt"
+                ]
+            },
+            {
+                "steps": 49952,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-49952.onnx",
+                "reward": null,
+                "creation_time": 1796616776.8160343,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-49952.pt"
+                ]
+            },
+            {
+                "steps": 74896,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-74896.onnx",
+                "reward": -1.8908957711287908,
+                "creation_time": 1796616790.5906684,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-74896.pt"
+                ]
+            },
+            {
+                "steps": 99872,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-99872.onnx",
+                "reward": null,
+                "creation_time": 1796616804.9201343,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-99872.pt"
+                ]
+            },
+            {
+                "steps": 124960,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-124960.onnx",
+                "reward": -1.4141164980828762,
+                "creation_time": 1796616820.013223,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-124960.pt"
+                ]
+            },
+            {
+                "steps": 149936,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-149936.onnx",
+                "reward": -1.1266257491978733,
+                "creation_time": 1796616833.201034,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-149936.pt"
+                ]
+            },
+            {
+                "steps": 174880,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-174880.onnx",
+                "reward": null,
+                "creation_time": 1796616847.2420363,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-174880.pt"
+                ]
+            },
+            {
+                "steps": 199968,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-199968.onnx",
+                "reward": -1.1718371387105435,
+                "creation_time": 1796616860.6370509,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-199968.pt"
+                ]
+            },
+            {
+                "steps": 224976,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-224976.onnx",
+                "reward": -0.6228241622447968,
+                "creation_time": 1796616880.9920828,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-224976.pt"
+                ]
+            },
+            {
+                "steps": 249888,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-249888.onnx",
+                "reward": null,
+                "creation_time": 1796616895.539359,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-249888.pt"
+                ]
+            },
+            {
+                "steps": 274941,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-274941.onnx",
+                "reward": 0.12179006170481443,
+                "creation_time": 1796616909.6875422,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-274941.pt"
+                ]
+            },
+            {
+                "steps": 299848,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-299848.onnx",
+                "reward": 4.4924292378127575,
+                "creation_time": 1796616929.9216328,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-299848.pt"
+                ]
+            },
+            {
+                "steps": 324813,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-324813.onnx",
+                "reward": 4.287459800640742,
+                "creation_time": 1796616956.3616996,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-324813.pt"
+                ]
+            },
+            {
+                "steps": 349773,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-349773.onnx",
+                "reward": 2.9454383629063767,
+                "creation_time": 1796616986.4728568,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-349773.pt"
+                ]
+            },
+            {
+                "steps": 374978,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-374978.onnx",
+                "reward": 2.7858285158872604,
+                "creation_time": 1796617026.3773322,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-374978.pt"
+                ]
+            },
+            {
+                "steps": 399992,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-399992.onnx",
+                "reward": 4.478633612394333,
+                "creation_time": 1796617057.4124982,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-399992.pt"
+                ]
+            },
+            {
+                "steps": 424904,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-424904.onnx",
+                "reward": 4.302967913010541,
+                "creation_time": 1796617091.2837076,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-424904.pt"
+                ]
+            },
+            {
+                "steps": 449936,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-449936.onnx",
+                "reward": 4.342278404080349,
+                "creation_time": 1796617120.7825716,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-449936.pt"
+                ]
+            },
+            {
+                "steps": 474759,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-474759.onnx",
+                "reward": 4.272711078325908,
+                "creation_time": 1796617157.7943342,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-474759.pt"
+                ]
+            },
+            {
+                "steps": 499929,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-499929.onnx",
+                "reward": 4.3737988620996475,
+                "creation_time": 1796617188.7474422,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-499929.pt"
+                ]
+            },
+            {
+                "steps": 524913,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-524913.onnx",
+                "reward": 4.095958494964768,
+                "creation_time": 1796617219.6559513,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-524913.pt"
+                ]
+            },
+            {
+                "steps": 549747,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-549747.onnx",
+                "reward": 4.473542756759203,
+                "creation_time": 1796617251.0880628,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-549747.pt"
+                ]
+            },
+            {
+                "steps": 574931,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-574931.onnx",
+                "reward": 4.397869229316711,
+                "creation_time": 1796617281.523777,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-574931.pt"
+                ]
+            },
+            {
+                "steps": 599975,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-599975.onnx",
+                "reward": 4.388877272605896,
+                "creation_time": 1796617317.2809203,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-599975.pt"
+                ]
+            },
+            {
+                "steps": 624756,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-624756.onnx",
+                "reward": 4.382671535015106,
+                "creation_time": 1796617348.5634887,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-624756.pt"
+                ]
+            },
+            {
+                "steps": 649948,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-649948.onnx",
+                "reward": 4.419549126178026,
+                "creation_time": 1796617379.6646702,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-649948.pt"
+                ]
+            },
+            {
+                "steps": 674989,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-674989.onnx",
+                "reward": 4.46131006790244,
+                "creation_time": 1796617410.2498956,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-674989.pt"
+                ]
+            },
+            {
+                "steps": 699997,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-699997.onnx",
+                "reward": 4.449723538852507,
+                "creation_time": 1796617441.9467115,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-699997.pt"
+                ]
+            },
+            {
+                "steps": 724904,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-724904.onnx",
+                "reward": 4.467677429318428,
+                "creation_time": 1796617478.8951468,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-724904.pt"
+                ]
+            },
+            {
+                "steps": 749934,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-749934.onnx",
+                "reward": 4.559898853302002,
+                "creation_time": 1796617509.0253358,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-749934.pt"
+                ]
+            },
+            {
+                "steps": 774895,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-774895.onnx",
+                "reward": 4.666876891255379,
+                "creation_time": 1796617539.2012465,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-774895.pt"
+                ]
+            },
+            {
+                "steps": 799981,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-799981.onnx",
+                "reward": 4.4584347431002,
+                "creation_time": 1796617571.2404702,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-799981.pt"
+                ]
+            },
+            {
+                "steps": 824947,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-824947.onnx",
+                "reward": 4.384804010391235,
+                "creation_time": 1796617606.0321605,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-824947.pt"
+                ]
+            },
+            {
+                "steps": 849746,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-849746.onnx",
+                "reward": 4.354731182257335,
+                "creation_time": 1796617634.9409173,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-849746.pt"
+                ]
+            },
+            {
+                "steps": 874862,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-874862.onnx",
+                "reward": 4.513470899313688,
+                "creation_time": 1796617666.308647,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-874862.pt"
+                ]
+            },
+            {
+                "steps": 899840,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-899840.onnx",
+                "reward": 4.5589576455262995,
+                "creation_time": 1796617695.4026556,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-899840.pt"
+                ]
+            },
+            {
+                "steps": 924936,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-924936.onnx",
+                "reward": 4.515502503141761,
+                "creation_time": 1796617725.5674767,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-924936.pt"
+                ]
+            },
+            {
+                "steps": 949851,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-949851.onnx",
+                "reward": 4.399750220775604,
+                "creation_time": 1796617763.1612113,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-949851.pt"
+                ]
+            },
+            {
+                "steps": 974819,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-974819.onnx",
+                "reward": 4.534404555956523,
+                "creation_time": 1796617791.7452219,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-974819.pt"
+                ]
+            },
+            {
+                "steps": 999785,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-999785.onnx",
+                "reward": 4.528583098860348,
+                "creation_time": 1796617821.0737388,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-999785.pt"
+                ]
+            },
+            {
+                "steps": 1024957,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1024957.onnx",
+                "reward": 0.35588553804775763,
+                "creation_time": 1796617852.2053719,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1024957.pt"
+                ]
+            },
+            {
+                "steps": 1049958,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1049958.onnx",
+                "reward": -0.8184489501374108,
+                "creation_time": 1796617881.2861145,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1049958.pt"
+                ]
+            },
+            {
+                "steps": 1074897,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1074897.onnx",
+                "reward": 0.3198067600076849,
+                "creation_time": 1796617920.4397295,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1074897.pt"
+                ]
+            },
+            {
+                "steps": 1099843,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1099843.onnx",
+                "reward": 0.5312892024715742,
+                "creation_time": 1796617949.4715743,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1099843.pt"
+                ]
+            },
+            {
+                "steps": 1124779,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1124779.onnx",
+                "reward": 2.379745120587556,
+                "creation_time": 1796617982.9169068,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1124779.pt"
+                ]
+            },
+            {
+                "steps": 1149826,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1149826.onnx",
+                "reward": 2.78483118057251,
+                "creation_time": 1796618013.6993906,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1149826.pt"
+                ]
+            },
+            {
+                "steps": 1174904,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1174904.onnx",
+                "reward": 4.3182655572891235,
+                "creation_time": 1796618050.1521041,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1174904.pt"
+                ]
+            },
+            {
+                "steps": 1199965,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1199965.onnx",
+                "reward": 3.502387782931328,
+                "creation_time": 1796618082.3853137,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1199965.pt"
+                ]
+            },
+            {
+                "steps": 1224900,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1224900.onnx",
+                "reward": 4.326451041481712,
+                "creation_time": 1796618115.3407347,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1224900.pt"
+                ]
+            },
+            {
+                "steps": 1249747,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1249747.onnx",
+                "reward": 4.06220097899437,
+                "creation_time": 1796618146.5494285,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1249747.pt"
+                ]
+            },
+            {
+                "steps": 1274964,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1274964.onnx",
+                "reward": 4.147372313340505,
+                "creation_time": 1796618176.9025044,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1274964.pt"
+                ]
+            },
+            {
+                "steps": 1299949,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1299949.onnx",
+                "reward": 4.4313477128744125,
+                "creation_time": 1796618211.494703,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1299949.pt"
+                ]
+            },
+            {
+                "steps": 1324744,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1324744.onnx",
+                "reward": 4.207415516887393,
+                "creation_time": 1796618241.4251213,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1324744.pt"
+                ]
+            },
+            {
+                "steps": 1349818,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1349818.onnx",
+                "reward": 4.175130395512832,
+                "creation_time": 1796618272.5145874,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1349818.pt"
+                ]
+            },
+            {
+                "steps": 1374763,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1374763.onnx",
+                "reward": 4.514142475128174,
+                "creation_time": 1796618303.3361833,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1374763.pt"
+                ]
+            },
+            {
+                "steps": 1399973,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1399973.onnx",
+                "reward": null,
+                "creation_time": 1796618342.258678,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1399973.pt"
+                ]
+            },
+            {
+                "steps": 1424831,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1424831.onnx",
+                "reward": 4.501738257706165,
+                "creation_time": 1796618373.5509284,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1424831.pt"
+                ]
+            },
+            {
+                "steps": 1449834,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1449834.onnx",
+                "reward": 4.538681007093853,
+                "creation_time": 1796618404.023419,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1449834.pt"
+                ]
+            },
+            {
+                "steps": 1474769,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1474769.onnx",
+                "reward": 4.644517153501511,
+                "creation_time": 1796618436.0613961,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1474769.pt"
+                ]
+            },
+            {
+                "steps": 1499777,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1499777.onnx",
+                "reward": 4.518950442473094,
+                "creation_time": 1796618466.92065,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1499777.pt"
+                ]
+            },
+            {
+                "steps": 1524951,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1524951.onnx",
+                "reward": 4.997602939605713,
+                "creation_time": 1796618503.5635283,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1524951.pt"
+                ]
+            },
+            {
+                "steps": 1549966,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1549966.onnx",
+                "reward": 4.532850003242492,
+                "creation_time": 1796618535.807321,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1549966.pt"
+                ]
+            },
+            {
+                "steps": 1574848,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1574848.onnx",
+                "reward": 4.439325728837182,
+                "creation_time": 1796618566.8834703,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1574848.pt"
+                ]
+            },
+            {
+                "steps": 1599960,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1599960.onnx",
+                "reward": 4.3135780067670915,
+                "creation_time": 1796618599.6472037,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1599960.pt"
+                ]
+            },
+            {
+                "steps": 1624849,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1624849.onnx",
+                "reward": 4.552319992333651,
+                "creation_time": 1796618628.3086324,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1624849.pt"
+                ]
+            },
+            {
+                "steps": 1649991,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1649991.onnx",
+                "reward": 4.516637961069743,
+                "creation_time": 1796618667.2842603,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1649991.pt"
+                ]
+            },
+            {
+                "steps": 1674873,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1674873.onnx",
+                "reward": 4.670246225595474,
+                "creation_time": 1796618696.7978525,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1674873.pt"
+                ]
+            },
+            {
+                "steps": 1699808,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1699808.onnx",
+                "reward": 4.695699191755718,
+                "creation_time": 1796618725.6861486,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1699808.pt"
+                ]
+            },
+            {
+                "steps": 1724778,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1724778.onnx",
+                "reward": 4.50072826559727,
+                "creation_time": 1796618757.0822532,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1724778.pt"
+                ]
+            },
+            {
+                "steps": 1749989,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1749989.onnx",
+                "reward": 4.570973071185025,
+                "creation_time": 1796618789.2332182,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1749989.pt"
+                ]
+            },
+            {
+                "steps": 1774760,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1774760.onnx",
+                "reward": 4.486522734165192,
+                "creation_time": 1796618823.383011,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1774760.pt"
+                ]
+            },
+            {
+                "steps": 1799956,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1799956.onnx",
+                "reward": 4.617614961587465,
+                "creation_time": 1796618853.734704,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1799956.pt"
+                ]
+            },
+            {
+                "steps": 1824939,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1824939.onnx",
+                "reward": 4.770329982042313,
+                "creation_time": 1796618886.1273556,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1824939.pt"
+                ]
+            },
+            {
+                "steps": 1849766,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1849766.onnx",
+                "reward": 4.376767134124583,
+                "creation_time": 1796618917.7705936,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1849766.pt"
+                ]
+            },
+            {
+                "steps": 1874862,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1874862.onnx",
+                "reward": 4.379491209983826,
+                "creation_time": 1796618955.428005,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1874862.pt"
+                ]
+            },
+            {
+                "steps": 1899795,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1899795.onnx",
+                "reward": 4.577878043055534,
+                "creation_time": 1796618986.8578322,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1899795.pt"
+                ]
+            },
+            {
+                "steps": 1924806,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1924806.onnx",
+                "reward": 4.731099024415016,
+                "creation_time": 1796619018.7294235,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1924806.pt"
+                ]
+            },
+            {
+                "steps": 1949881,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1949881.onnx",
+                "reward": 4.825358904543377,
+                "creation_time": 1796619049.0451596,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1949881.pt"
+                ]
+            },
+            {
+                "steps": 1974807,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1974807.onnx",
+                "reward": 4.765007151711371,
+                "creation_time": 1796619078.4161532,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1974807.pt"
+                ]
+            },
+            {
+                "steps": 1999864,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1999864.onnx",
+                "reward": 5.5185511112213135,
+                "creation_time": 1796619115.549065,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-1999864.pt"
+                ]
+            },
+            {
+                "steps": 2024772,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2024772.onnx",
+                "reward": 4.887934565544128,
+                "creation_time": 1796619147.657302,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2024772.pt"
+                ]
+            },
+            {
+                "steps": 2049871,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2049871.onnx",
+                "reward": 6.013559897740682,
+                "creation_time": 1796619180.0243585,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2049871.pt"
+                ]
+            },
+            {
+                "steps": 2074866,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2074866.onnx",
+                "reward": 6.187387308249106,
+                "creation_time": 1796619210.5938041,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2074866.pt"
+                ]
+            },
+            {
+                "steps": 2099846,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2099846.onnx",
+                "reward": 6.328604406118393,
+                "creation_time": 1796619243.4805026,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2099846.pt"
+                ]
+            },
+            {
+                "steps": 2124958,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2124958.onnx",
+                "reward": 6.434751817158291,
+                "creation_time": 1796619279.631931,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2124958.pt"
+                ]
+            },
+            {
+                "steps": 2149800,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2149800.onnx",
+                "reward": 6.278941945234934,
+                "creation_time": 1796619312.5687137,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2149800.pt"
+                ]
+            },
+            {
+                "steps": 2174972,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2174972.onnx",
+                "reward": 6.667227063860212,
+                "creation_time": 1796619344.8961263,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2174972.pt"
+                ]
+            },
+            {
+                "steps": 2199877,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2199877.onnx",
+                "reward": 6.4305833503603935,
+                "creation_time": 1796619375.839884,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2199877.pt"
+                ]
+            },
+            {
+                "steps": 2224801,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2224801.onnx",
+                "reward": 6.695413708686829,
+                "creation_time": 1796619411.5006974,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2224801.pt"
+                ]
+            },
+            {
+                "steps": 2249749,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2249749.onnx",
+                "reward": 6.242948671181996,
+                "creation_time": 1796619440.8149924,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2249749.pt"
+                ]
+            },
+            {
+                "steps": 2274887,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2274887.onnx",
+                "reward": 6.300795316696167,
+                "creation_time": 1796619472.4579954,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2274887.pt"
+                ]
+            },
+            {
+                "steps": 2299988,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2299988.onnx",
+                "reward": 6.56895694732666,
+                "creation_time": 1796619504.7314749,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2299988.pt"
+                ]
+            },
+            {
+                "steps": 2324867,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2324867.onnx",
+                "reward": 6.503500720550274,
+                "creation_time": 1796619537.0248845,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2324867.pt"
+                ]
+            },
+            {
+                "steps": 2349905,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2349905.onnx",
+                "reward": 6.733299573262532,
+                "creation_time": 1796619572.9470007,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2349905.pt"
+                ]
+            },
+            {
+                "steps": 2374946,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2374946.onnx",
+                "reward": 6.520072865486145,
+                "creation_time": 1796619602.6224308,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2374946.pt"
+                ]
+            },
+            {
+                "steps": 2399904,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2399904.onnx",
+                "reward": 6.425248026847839,
+                "creation_time": 1796619634.5924382,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2399904.pt"
+                ]
+            },
+            {
+                "steps": 2424871,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2424871.onnx",
+                "reward": 6.6317568100415745,
+                "creation_time": 1796619662.4538758,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2424871.pt"
+                ]
+            },
+            {
+                "steps": 2449896,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2449896.onnx",
+                "reward": 6.637274124405601,
+                "creation_time": 1796619693.1426365,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2449896.pt"
+                ]
+            },
+            {
+                "steps": 2474837,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2474837.onnx",
+                "reward": 6.6683098740047875,
+                "creation_time": 1796619728.847861,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2474837.pt"
+                ]
+            },
+            {
+                "steps": 2499996,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2499996.onnx",
+                "reward": 6.6164661327997845,
+                "creation_time": 1796619756.662742,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2499996.pt"
+                ]
+            },
+            {
+                "steps": 2524751,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2524751.onnx",
+                "reward": 6.4647815393077,
+                "creation_time": 1796619787.6236544,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2524751.pt"
+                ]
+            },
+            {
+                "steps": 2549962,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2549962.onnx",
+                "reward": 6.558724711018224,
+                "creation_time": 1796619818.436485,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2549962.pt"
+                ]
+            },
+            {
+                "steps": 2574802,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2574802.onnx",
+                "reward": 6.920109033584595,
+                "creation_time": 1796619855.3059366,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2574802.pt"
+                ]
+            },
+            {
+                "steps": 2599879,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2599879.onnx",
+                "reward": 6.5870004296302795,
+                "creation_time": 1796619886.509794,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2599879.pt"
+                ]
+            },
+            {
+                "steps": 2624868,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2624868.onnx",
+                "reward": 6.567120623588562,
+                "creation_time": 1796619919.452103,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2624868.pt"
+                ]
+            },
+            {
+                "steps": 2649988,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2649988.onnx",
+                "reward": 6.6305792927742,
+                "creation_time": 1796619950.4037912,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2649988.pt"
+                ]
+            },
+            {
+                "steps": 2674894,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2674894.onnx",
+                "reward": 6.599191971619924,
+                "creation_time": 1796619980.197539,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2674894.pt"
+                ]
+            },
+            {
+                "steps": 2699909,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2699909.onnx",
+                "reward": 6.225757797559102,
+                "creation_time": 1796620018.4063852,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2699909.pt"
+                ]
+            },
+            {
+                "steps": 2724907,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2724907.onnx",
+                "reward": 6.750967303911845,
+                "creation_time": 1796620051.0780237,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2724907.pt"
+                ]
+            },
+            {
+                "steps": 2749946,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2749946.onnx",
+                "reward": 6.614426222112444,
+                "creation_time": 1796620084.2278337,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2749946.pt"
+                ]
+            },
+            {
+                "steps": 2774851,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2774851.onnx",
+                "reward": 6.58232815887617,
+                "creation_time": 1796620116.7021616,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2774851.pt"
+                ]
+            },
+            {
+                "steps": 2799833,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2799833.onnx",
+                "reward": 6.59393492882902,
+                "creation_time": 1796620149.135925,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2799833.pt"
+                ]
+            },
+            {
+                "steps": 2824781,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2824781.onnx",
+                "reward": 6.277947982152303,
+                "creation_time": 1796620185.1562781,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2824781.pt"
+                ]
+            },
+            {
+                "steps": 2849988,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2849988.onnx",
+                "reward": 6.784137398004532,
+                "creation_time": 1796620213.699379,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2849988.pt"
+                ]
+            },
+            {
+                "steps": 2874970,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2874970.onnx",
+                "reward": 6.702219985425472,
+                "creation_time": 1796620244.4010596,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2874970.pt"
+                ]
+            },
+            {
+                "steps": 2899894,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2899894.onnx",
+                "reward": 6.577229902148247,
+                "creation_time": 1796620276.9215708,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2899894.pt"
+                ]
+            },
+            {
+                "steps": 2924935,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2924935.onnx",
+                "reward": 6.521059003568465,
+                "creation_time": 1796620305.8766017,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2924935.pt"
+                ]
+            },
+            {
+                "steps": 2949883,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2949883.onnx",
+                "reward": 7.016144543886185,
+                "creation_time": 1796620340.2425969,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2949883.pt"
+                ]
+            },
+            {
+                "steps": 2974874,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2974874.onnx",
+                "reward": 6.682901765619006,
+                "creation_time": 1796620371.4891245,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2974874.pt"
+                ]
+            },
+            {
+                "steps": 2999931,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2999931.onnx",
+                "reward": 6.624670670146034,
+                "creation_time": 1796620403.204743,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-2999931.pt"
+                ]
+            },
+            {
+                "steps": 3024897,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3024897.onnx",
+                "reward": 6.204546539947905,
+                "creation_time": 1796620433.7773046,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3024897.pt"
+                ]
+            },
+            {
+                "steps": 3049746,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3049746.onnx",
+                "reward": 6.887373745441437,
+                "creation_time": 1796620468.1413083,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3049746.pt"
+                ]
+            },
+            {
+                "steps": 3074797,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3074797.onnx",
+                "reward": 6.743135227097405,
+                "creation_time": 1796620497.0778818,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3074797.pt"
+                ]
+            },
+            {
+                "steps": 3099788,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3099788.onnx",
+                "reward": 6.731592992941539,
+                "creation_time": 1796620529.5408628,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3099788.pt"
+                ]
+            },
+            {
+                "steps": 3124852,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3124852.onnx",
+                "reward": 6.850802348719703,
+                "creation_time": 1796620559.6815357,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3124852.pt"
+                ]
+            },
+            {
+                "steps": 3149872,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3149872.onnx",
+                "reward": 6.6137930899858475,
+                "creation_time": 1796620589.860708,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3149872.pt"
+                ]
+            },
+            {
+                "steps": 3174852,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3174852.onnx",
+                "reward": 6.902113234996795,
+                "creation_time": 1796620623.8747597,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3174852.pt"
+                ]
+            },
+            {
+                "steps": 3199841,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3199841.onnx",
+                "reward": 6.5636318524678545,
+                "creation_time": 1796620652.5637324,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3199841.pt"
+                ]
+            },
+            {
+                "steps": 3224931,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3224931.onnx",
+                "reward": 6.704786586761474,
+                "creation_time": 1796620683.8095315,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3224931.pt"
+                ]
+            },
+            {
+                "steps": 3249794,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3249794.onnx",
+                "reward": 6.727771809101105,
+                "creation_time": 1796620713.830677,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3249794.pt"
+                ]
+            },
+            {
+                "steps": 3274773,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3274773.onnx",
+                "reward": 6.7407682682528645,
+                "creation_time": 1796620745.0259957,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3274773.pt"
+                ]
+            },
+            {
+                "steps": 3299976,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3299976.onnx",
+                "reward": 6.657427608966827,
+                "creation_time": 1796620780.2877078,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3299976.pt"
+                ]
+            },
+            {
+                "steps": 3324944,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3324944.onnx",
+                "reward": 6.63380354642868,
+                "creation_time": 1796620811.4110036,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3324944.pt"
+                ]
+            },
+            {
+                "steps": 3349874,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3349874.onnx",
+                "reward": 6.698538525538011,
+                "creation_time": 1796620843.2155616,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3349874.pt"
+                ]
+            },
+            {
+                "steps": 3374751,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3374751.onnx",
+                "reward": 6.652307703577239,
+                "creation_time": 1796620872.707717,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3374751.pt"
+                ]
+            },
+            {
+                "steps": 3399746,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3399746.onnx",
+                "reward": 6.139528274536133,
+                "creation_time": 1796620907.856604,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3399746.pt"
+                ]
+            },
+            {
+                "steps": 3424881,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3424881.onnx",
+                "reward": 6.619867646694184,
+                "creation_time": 1796620940.0892797,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3424881.pt"
+                ]
+            },
+            {
+                "steps": 3449762,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3449762.onnx",
+                "reward": 6.6481352835893635,
+                "creation_time": 1796620969.6861813,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3449762.pt"
+                ]
+            },
+            {
+                "steps": 3474983,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3474983.onnx",
+                "reward": 6.569690432813433,
+                "creation_time": 1796621000.9043317,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3474983.pt"
+                ]
+            },
+            {
+                "steps": 3499974,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3499974.onnx",
+                "reward": 6.69625933131864,
+                "creation_time": 1796621031.678225,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3499974.pt"
+                ]
+            },
+            {
+                "steps": 3524979,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3524979.onnx",
+                "reward": 6.411260584990184,
+                "creation_time": 1796621065.445871,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3524979.pt"
+                ]
+            },
+            {
+                "steps": 3549822,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3549822.onnx",
+                "reward": 6.794239260933616,
+                "creation_time": 1796621095.4292758,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3549822.pt"
+                ]
+            },
+            {
+                "steps": 3574989,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3574989.onnx",
+                "reward": 6.716566239084516,
+                "creation_time": 1796621126.5503283,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3574989.pt"
+                ]
+            },
+            {
+                "steps": 3599980,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3599980.onnx",
+                "reward": 6.683424651622772,
+                "creation_time": 1796621158.515842,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3599980.pt"
+                ]
+            },
+            {
+                "steps": 3624766,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3624766.onnx",
+                "reward": 6.520505280205698,
+                "creation_time": 1796621190.3549953,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3624766.pt"
+                ]
+            },
+            {
+                "steps": 3649969,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3649969.onnx",
+                "reward": 6.69267050921917,
+                "creation_time": 1796621227.1329758,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3649969.pt"
+                ]
+            },
+            {
+                "steps": 3674957,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3674957.onnx",
+                "reward": 6.813055415948232,
+                "creation_time": 1796621258.6743019,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3674957.pt"
+                ]
+            },
+            {
+                "steps": 3699882,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3699882.onnx",
+                "reward": 6.734198987483978,
+                "creation_time": 1796621289.029216,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3699882.pt"
+                ]
+            },
+            {
+                "steps": 3724860,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3724860.onnx",
+                "reward": 6.777561554908752,
+                "creation_time": 1796621320.573258,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3724860.pt"
+                ]
+            },
+            {
+                "steps": 3749831,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3749831.onnx",
+                "reward": 6.424483299255371,
+                "creation_time": 1796621355.4916322,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3749831.pt"
+                ]
+            },
+            {
+                "steps": 3774960,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3774960.onnx",
+                "reward": 6.581214447816213,
+                "creation_time": 1796621387.874371,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3774960.pt"
+                ]
+            },
+            {
+                "steps": 3799873,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3799873.onnx",
+                "reward": 6.759863416353862,
+                "creation_time": 1796621417.5295408,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3799873.pt"
+                ]
+            },
+            {
+                "steps": 3824982,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3824982.onnx",
+                "reward": 6.665375192960103,
+                "creation_time": 1796621449.327034,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3824982.pt"
+                ]
+            },
+            {
+                "steps": 3849976,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3849976.onnx",
+                "reward": 6.645117540359497,
+                "creation_time": 1796621480.0081575,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3849976.pt"
+                ]
+            },
+            {
+                "steps": 3874996,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3874996.onnx",
+                "reward": 6.637462956564767,
+                "creation_time": 1796621515.081035,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3874996.pt"
+                ]
+            },
+            {
+                "steps": 3899819,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3899819.onnx",
+                "reward": 6.7483368754386905,
+                "creation_time": 1796621544.2525513,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3899819.pt"
+                ]
+            },
+            {
+                "steps": 3924770,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3924770.onnx",
+                "reward": 6.678566443292718,
+                "creation_time": 1796621573.7906964,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3924770.pt"
+                ]
+            },
+            {
+                "steps": 3949913,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3949913.onnx",
+                "reward": 6.7382059574127195,
+                "creation_time": 1796621604.0916662,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3949913.pt"
+                ]
+            },
+            {
+                "steps": 3974970,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3974970.onnx",
+                "reward": 6.720392086289146,
+                "creation_time": 1796621635.7732582,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3974970.pt"
+                ]
+            },
+            {
+                "steps": 3999894,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3999894.onnx",
+                "reward": 6.761008103688558,
+                "creation_time": 1796621671.9244075,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-3999894.pt"
+                ]
+            },
+            {
+                "steps": 4000006,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-4000006.onnx",
+                "reward": 6.705376029014587,
+                "creation_time": 1796621672.0451605,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-4000006.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 4000006,
+            "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart.onnx",
+            "reward": 6.705376029014587,
+            "creation_time": 1796621672.0451605,
+            "auxillary_file_paths": [
+                "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\tracksf2_naive_s2\\Kart\\Kart-4000006.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

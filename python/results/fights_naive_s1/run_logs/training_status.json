@@ -1,0 +1,1166 @@
+{
+    "stage": {
+        "lesson_num": 0
+    },
+    "reward_mode": {
+        "lesson_num": 0
+    },
+    "gamma": {
+        "lesson_num": 0
+    },
+    "num_areas": {
+        "lesson_num": 0
+    },
+    "track": {
+        "lesson_num": 0
+    },
+    "laps_per_episode": {
+        "lesson_num": 0
+    },
+    "episode_time_limit": {
+        "lesson_num": 0
+    },
+    "paint_charge": {
+        "lesson_num": 0
+    },
+    "paint_cliff": {
+        "lesson_num": 0
+    },
+    "paint_jump": {
+        "lesson_num": 0
+    },
+    "item_weight_boost": {
+        "lesson_num": 0
+    },
+    "item_weight_shot": {
+        "lesson_num": 0
+    },
+    "item_weight_pulse": {
+        "lesson_num": 0
+    },
+    "r_lap_bonus": {
+        "lesson_num": 0
+    },
+    "r_elimination_penalty": {
+        "lesson_num": 0
+    },
+    "r_overtake": {
+        "lesson_num": 0
+    },
+    "r_knockout": {
+        "lesson_num": 0
+    },
+    "r_spin_out": {
+        "lesson_num": 0
+    },
+    "knockout_window": {
+        "lesson_num": 0
+    },
+    "Kart": {
+        "checkpoints": [
+            {
+                "steps": 24791,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-24791.onnx",
+                "reward": 24.348557915006364,
+                "creation_time": 1796752713.430503,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-24791.pt"
+                ]
+            },
+            {
+                "steps": 49840,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-49840.onnx",
+                "reward": 27.346508774492477,
+                "creation_time": 1796752752.7870646,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-49840.pt"
+                ]
+            },
+            {
+                "steps": 74775,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-74775.onnx",
+                "reward": 25.183180682361126,
+                "creation_time": 1796752795.6821053,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-74775.pt"
+                ]
+            },
+            {
+                "steps": 99745,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-99745.onnx",
+                "reward": 23.354634419083595,
+                "creation_time": 1796752833.2432876,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-99745.pt"
+                ]
+            },
+            {
+                "steps": 124816,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-124816.onnx",
+                "reward": 27.092339754104614,
+                "creation_time": 1796752876.3606927,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-124816.pt"
+                ]
+            },
+            {
+                "steps": 149892,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-149892.onnx",
+                "reward": 20.186509418818687,
+                "creation_time": 1796752917.5954306,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-149892.pt"
+                ]
+            },
+            {
+                "steps": 174872,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-174872.onnx",
+                "reward": 24.181564059522415,
+                "creation_time": 1796752954.2541819,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-174872.pt"
+                ]
+            },
+            {
+                "steps": 199990,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-199990.onnx",
+                "reward": 26.280619591474533,
+                "creation_time": 1796752992.945584,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-199990.pt"
+                ]
+            },
+            {
+                "steps": 224897,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-224897.onnx",
+                "reward": 24.80880483786265,
+                "creation_time": 1796753029.95632,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-224897.pt"
+                ]
+            },
+            {
+                "steps": 249894,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-249894.onnx",
+                "reward": 28.25076448917389,
+                "creation_time": 1796753072.9752176,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-249894.pt"
+                ]
+            },
+            {
+                "steps": 274851,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-274851.onnx",
+                "reward": 23.969846982508898,
+                "creation_time": 1796753112.8325334,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-274851.pt"
+                ]
+            },
+            {
+                "steps": 299842,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-299842.onnx",
+                "reward": 27.157808996737003,
+                "creation_time": 1796753152.6925194,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-299842.pt"
+                ]
+            },
+            {
+                "steps": 324930,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-324930.onnx",
+                "reward": 26.69999204277992,
+                "creation_time": 1796753193.5409055,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-324930.pt"
+                ]
+            },
+            {
+                "steps": 349787,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-349787.onnx",
+                "reward": 21.745118411148297,
+                "creation_time": 1796753234.9598532,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-349787.pt"
+                ]
+            },
+            {
+                "steps": 374863,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-374863.onnx",
+                "reward": 25.977257877588272,
+                "creation_time": 1796753283.2075176,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-374863.pt"
+                ]
+            },
+            {
+                "steps": 399925,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-399925.onnx",
+                "reward": 26.526175555586814,
+                "creation_time": 1796753321.911923,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-399925.pt"
+                ]
+            },
+            {
+                "steps": 424822,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-424822.onnx",
+                "reward": 25.90885951866706,
+                "creation_time": 1796753360.4412386,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-424822.pt"
+                ]
+            },
+            {
+                "steps": 449892,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-449892.onnx",
+                "reward": 27.044756844639778,
+                "creation_time": 1796753396.457899,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-449892.pt"
+                ]
+            },
+            {
+                "steps": 474767,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-474767.onnx",
+                "reward": null,
+                "creation_time": 1796753435.6842673,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-474767.pt"
+                ]
+            },
+            {
+                "steps": 499884,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-499884.onnx",
+                "reward": 26.414709836244583,
+                "creation_time": 1796753472.1509876,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-499884.pt"
+                ]
+            },
+            {
+                "steps": 524818,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-524818.onnx",
+                "reward": 20.91315761804581,
+                "creation_time": 1796753512.249258,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-524818.pt"
+                ]
+            },
+            {
+                "steps": 549793,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-549793.onnx",
+                "reward": 21.83631071448326,
+                "creation_time": 1796753552.563651,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-549793.pt"
+                ]
+            },
+            {
+                "steps": 574808,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-574808.onnx",
+                "reward": 25.930815644562244,
+                "creation_time": 1796753592.7571042,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-574808.pt"
+                ]
+            },
+            {
+                "steps": 599922,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-599922.onnx",
+                "reward": 25.357399543126423,
+                "creation_time": 1796753637.2120063,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-599922.pt"
+                ]
+            },
+            {
+                "steps": 624852,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-624852.onnx",
+                "reward": 25.357842435439427,
+                "creation_time": 1796753679.6435318,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-624852.pt"
+                ]
+            },
+            {
+                "steps": 649950,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-649950.onnx",
+                "reward": 27.074043095111847,
+                "creation_time": 1796753721.6556637,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-649950.pt"
+                ]
+            },
+            {
+                "steps": 674853,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-674853.onnx",
+                "reward": 25.338130335916173,
+                "creation_time": 1796753765.2631652,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-674853.pt"
+                ]
+            },
+            {
+                "steps": 699887,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-699887.onnx",
+                "reward": 27.122904437594116,
+                "creation_time": 1796753805.2007754,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-699887.pt"
+                ]
+            },
+            {
+                "steps": 724933,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-724933.onnx",
+                "reward": 27.589697086811064,
+                "creation_time": 1796753849.5595787,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-724933.pt"
+                ]
+            },
+            {
+                "steps": 749990,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-749990.onnx",
+                "reward": 27.883883097342082,
+                "creation_time": 1796753889.6304705,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-749990.pt"
+                ]
+            },
+            {
+                "steps": 774868,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-774868.onnx",
+                "reward": 27.18502367536227,
+                "creation_time": 1796753929.9903245,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-774868.pt"
+                ]
+            },
+            {
+                "steps": 799820,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-799820.onnx",
+                "reward": 27.77889514886416,
+                "creation_time": 1796753969.6850312,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-799820.pt"
+                ]
+            },
+            {
+                "steps": 824978,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-824978.onnx",
+                "reward": null,
+                "creation_time": 1796754015.2620406,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-824978.pt"
+                ]
+            },
+            {
+                "steps": 849854,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-849854.onnx",
+                "reward": 26.06401288509369,
+                "creation_time": 1796754056.709582,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-849854.pt"
+                ]
+            },
+            {
+                "steps": 874841,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-874841.onnx",
+                "reward": 27.223655939102173,
+                "creation_time": 1796754101.0609562,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-874841.pt"
+                ]
+            },
+            {
+                "steps": 899760,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-899760.onnx",
+                "reward": 27.418722578457423,
+                "creation_time": 1796754139.074667,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-899760.pt"
+                ]
+            },
+            {
+                "steps": 924848,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-924848.onnx",
+                "reward": 27.293340906500816,
+                "creation_time": 1796754182.0638618,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-924848.pt"
+                ]
+            },
+            {
+                "steps": 949997,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-949997.onnx",
+                "reward": 27.55341911315918,
+                "creation_time": 1796754225.478925,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-949997.pt"
+                ]
+            },
+            {
+                "steps": 974860,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-974860.onnx",
+                "reward": 27.98266063630581,
+                "creation_time": 1796754264.5379066,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-974860.pt"
+                ]
+            },
+            {
+                "steps": 999938,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-999938.onnx",
+                "reward": 27.822915583848953,
+                "creation_time": 1796754302.1485367,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-999938.pt"
+                ]
+            },
+            {
+                "steps": 1024998,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1024998.onnx",
+                "reward": 27.933325973424044,
+                "creation_time": 1796754344.0357227,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1024998.pt"
+                ]
+            },
+            {
+                "steps": 1049958,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1049958.onnx",
+                "reward": 24.719555968747418,
+                "creation_time": 1796754379.6009479,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1049958.pt"
+                ]
+            },
+            {
+                "steps": 1074994,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1074994.onnx",
+                "reward": 27.98724575837453,
+                "creation_time": 1796754423.1411195,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1074994.pt"
+                ]
+            },
+            {
+                "steps": 1099975,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1099975.onnx",
+                "reward": 27.923297092318535,
+                "creation_time": 1796754465.3826315,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1099975.pt"
+                ]
+            },
+            {
+                "steps": 1124956,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1124956.onnx",
+                "reward": 25.04849868350559,
+                "creation_time": 1796754507.0896742,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1124956.pt"
+                ]
+            },
+            {
+                "steps": 1149837,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1149837.onnx",
+                "reward": 21.611996788531542,
+                "creation_time": 1796754547.6044037,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1149837.pt"
+                ]
+            },
+            {
+                "steps": 1174822,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1174822.onnx",
+                "reward": null,
+                "creation_time": 1796754593.810105,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1174822.pt"
+                ]
+            },
+            {
+                "steps": 1199959,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1199959.onnx",
+                "reward": 18.08845277627309,
+                "creation_time": 1796754634.1729922,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1199959.pt"
+                ]
+            },
+            {
+                "steps": 1224901,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1224901.onnx",
+                "reward": 23.243821105786733,
+                "creation_time": 1796754677.3179522,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1224901.pt"
+                ]
+            },
+            {
+                "steps": 1249745,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1249745.onnx",
+                "reward": 25.426209695637226,
+                "creation_time": 1796754718.0108569,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1249745.pt"
+                ]
+            },
+            {
+                "steps": 1274777,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1274777.onnx",
+                "reward": 25.06315982767514,
+                "creation_time": 1796754759.5587735,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1274777.pt"
+                ]
+            },
+            {
+                "steps": 1299864,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1299864.onnx",
+                "reward": null,
+                "creation_time": 1796754804.397194,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1299864.pt"
+                ]
+            },
+            {
+                "steps": 1324952,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1324952.onnx",
+                "reward": 20.688771229982375,
+                "creation_time": 1796754846.6360812,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1324952.pt"
+                ]
+            },
+            {
+                "steps": 1349856,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1349856.onnx",
+                "reward": 25.72711447477341,
+                "creation_time": 1796754881.4611087,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1349856.pt"
+                ]
+            },
+            {
+                "steps": 1374835,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1374835.onnx",
+                "reward": 22.946497255137988,
+                "creation_time": 1796754921.085301,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1374835.pt"
+                ]
+            },
+            {
+                "steps": 1399780,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1399780.onnx",
+                "reward": 27.646375540892283,
+                "creation_time": 1796754962.945508,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1399780.pt"
+                ]
+            },
+            {
+                "steps": 1424881,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1424881.onnx",
+                "reward": 26.239657759666443,
+                "creation_time": 1796755008.0005622,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1424881.pt"
+                ]
+            },
+            {
+                "steps": 1449988,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1449988.onnx",
+                "reward": 21.69571660757065,
+                "creation_time": 1796755048.4747386,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1449988.pt"
+                ]
+            },
+            {
+                "steps": 1474764,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1474764.onnx",
+                "reward": 23.0120213500091,
+                "creation_time": 1796755088.1764162,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1474764.pt"
+                ]
+            },
+            {
+                "steps": 1499854,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1499854.onnx",
+                "reward": 25.827539566904306,
+                "creation_time": 1796755126.334229,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1499854.pt"
+                ]
+            },
+            {
+                "steps": 1524770,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1524770.onnx",
+                "reward": 26.06512241065502,
+                "creation_time": 1796755168.2956178,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1524770.pt"
+                ]
+            },
+            {
+                "steps": 1549920,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1549920.onnx",
+                "reward": 27.8676114320755,
+                "creation_time": 1796755215.1823065,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1549920.pt"
+                ]
+            },
+            {
+                "steps": 1574909,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1574909.onnx",
+                "reward": 28.013846305283632,
+                "creation_time": 1796755255.3527303,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1574909.pt"
+                ]
+            },
+            {
+                "steps": 1599771,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1599771.onnx",
+                "reward": 27.812637154545104,
+                "creation_time": 1796755293.529134,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1599771.pt"
+                ]
+            },
+            {
+                "steps": 1624852,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1624852.onnx",
+                "reward": 27.192796683311464,
+                "creation_time": 1796755332.1083758,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1624852.pt"
+                ]
+            },
+            {
+                "steps": 1649761,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1649761.onnx",
+                "reward": 27.015429258346558,
+                "creation_time": 1796755377.9213982,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1649761.pt"
+                ]
+            },
+            {
+                "steps": 1674993,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1674993.onnx",
+                "reward": 19.622697790463764,
+                "creation_time": 1796755414.7029998,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1674993.pt"
+                ]
+            },
+            {
+                "steps": 1699942,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1699942.onnx",
+                "reward": 27.65773727496465,
+                "creation_time": 1796755455.0991912,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1699942.pt"
+                ]
+            },
+            {
+                "steps": 1724873,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1724873.onnx",
+                "reward": 24.586512302358944,
+                "creation_time": 1796755493.7334068,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1724873.pt"
+                ]
+            },
+            {
+                "steps": 1749788,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1749788.onnx",
+                "reward": 27.012036311626435,
+                "creation_time": 1796755528.7349174,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1749788.pt"
+                ]
+            },
+            {
+                "steps": 1774923,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1774923.onnx",
+                "reward": 27.519073645273846,
+                "creation_time": 1796755572.1278005,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1774923.pt"
+                ]
+            },
+            {
+                "steps": 1799866,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1799866.onnx",
+                "reward": 27.60567867010832,
+                "creation_time": 1796755610.561855,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1799866.pt"
+                ]
+            },
+            {
+                "steps": 1824969,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1824969.onnx",
+                "reward": 24.484723183843826,
+                "creation_time": 1796755654.153694,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1824969.pt"
+                ]
+            },
+            {
+                "steps": 1849908,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1849908.onnx",
+                "reward": 24.856080536658947,
+                "creation_time": 1796755693.3477392,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1849908.pt"
+                ]
+            },
+            {
+                "steps": 1874953,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1874953.onnx",
+                "reward": 27.384480118751526,
+                "creation_time": 1796755731.056921,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1874953.pt"
+                ]
+            },
+            {
+                "steps": 1899832,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1899832.onnx",
+                "reward": 28.109733748435975,
+                "creation_time": 1796755777.8306215,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1899832.pt"
+                ]
+            },
+            {
+                "steps": 1924772,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1924772.onnx",
+                "reward": 24.234041580132075,
+                "creation_time": 1796755816.0259013,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1924772.pt"
+                ]
+            },
+            {
+                "steps": 1949771,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1949771.onnx",
+                "reward": 27.537555873394012,
+                "creation_time": 1796755860.3795552,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1949771.pt"
+                ]
+            },
+            {
+                "steps": 1974980,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1974980.onnx",
+                "reward": 25.93968976289034,
+                "creation_time": 1796755902.3181903,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1974980.pt"
+                ]
+            },
+            {
+                "steps": 1999872,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1999872.onnx",
+                "reward": 29.226943373680115,
+                "creation_time": 1796755949.2659843,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-1999872.pt"
+                ]
+            },
+            {
+                "steps": 2024915,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2024915.onnx",
+                "reward": 18.20080629984538,
+                "creation_time": 1796755990.038374,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2024915.pt"
+                ]
+            },
+            {
+                "steps": 2049795,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2049795.onnx",
+                "reward": 27.406584560871124,
+                "creation_time": 1796756031.070561,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2049795.pt"
+                ]
+            },
+            {
+                "steps": 2074845,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2074845.onnx",
+                "reward": 27.497141586882726,
+                "creation_time": 1796756072.2479432,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2074845.pt"
+                ]
+            },
+            {
+                "steps": 2099783,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2099783.onnx",
+                "reward": 27.623908407986164,
+                "creation_time": 1796756113.8600008,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2099783.pt"
+                ]
+            },
+            {
+                "steps": 2124956,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2124956.onnx",
+                "reward": 27.435699621836346,
+                "creation_time": 1796756159.3591037,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2124956.pt"
+                ]
+            },
+            {
+                "steps": 2149754,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2149754.onnx",
+                "reward": 24.066666424274445,
+                "creation_time": 1796756198.1385992,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2149754.pt"
+                ]
+            },
+            {
+                "steps": 2174817,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2174817.onnx",
+                "reward": 24.82673958756707,
+                "creation_time": 1796756235.550413,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2174817.pt"
+                ]
+            },
+            {
+                "steps": 2199926,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2199926.onnx",
+                "reward": 27.419025166676594,
+                "creation_time": 1796756275.2111547,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2199926.pt"
+                ]
+            },
+            {
+                "steps": 2224782,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2224782.onnx",
+                "reward": 26.99553688934871,
+                "creation_time": 1796756311.425899,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2224782.pt"
+                ]
+            },
+            {
+                "steps": 2249879,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2249879.onnx",
+                "reward": 26.50870281457901,
+                "creation_time": 1796756357.607446,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2249879.pt"
+                ]
+            },
+            {
+                "steps": 2274869,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2274869.onnx",
+                "reward": 27.445276935895283,
+                "creation_time": 1796756398.1044984,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2274869.pt"
+                ]
+            },
+            {
+                "steps": 2299884,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2299884.onnx",
+                "reward": 27.408016681671143,
+                "creation_time": 1796756438.856975,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2299884.pt"
+                ]
+            },
+            {
+                "steps": 2324854,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2324854.onnx",
+                "reward": 26.3461537531444,
+                "creation_time": 1796756479.8681357,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2324854.pt"
+                ]
+            },
+            {
+                "steps": 2349901,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2349901.onnx",
+                "reward": 27.94723331928253,
+                "creation_time": 1796756522.1517498,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2349901.pt"
+                ]
+            },
+            {
+                "steps": 2374933,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2374933.onnx",
+                "reward": 27.942883451779682,
+                "creation_time": 1796756560.2125478,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2374933.pt"
+                ]
+            },
+            {
+                "steps": 2399914,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2399914.onnx",
+                "reward": 23.297314488887785,
+                "creation_time": 1796756600.7262087,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2399914.pt"
+                ]
+            },
+            {
+                "steps": 2424832,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2424832.onnx",
+                "reward": 27.595766738057137,
+                "creation_time": 1796756639.1692219,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2424832.pt"
+                ]
+            },
+            {
+                "steps": 2449974,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2449974.onnx",
+                "reward": 27.035465614000955,
+                "creation_time": 1796756676.1861465,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2449974.pt"
+                ]
+            },
+            {
+                "steps": 2474897,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2474897.onnx",
+                "reward": null,
+                "creation_time": 1796756721.2431626,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2474897.pt"
+                ]
+            },
+            {
+                "steps": 2499876,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2499876.onnx",
+                "reward": 27.39696560587202,
+                "creation_time": 1796756761.6504462,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2499876.pt"
+                ]
+            },
+            {
+                "steps": 2524771,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2524771.onnx",
+                "reward": 23.91468409555299,
+                "creation_time": 1796756801.3984728,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2524771.pt"
+                ]
+            },
+            {
+                "steps": 2549993,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2549993.onnx",
+                "reward": 26.690491596857708,
+                "creation_time": 1796756845.5186536,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2549993.pt"
+                ]
+            },
+            {
+                "steps": 2574892,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2574892.onnx",
+                "reward": 27.109260466363693,
+                "creation_time": 1796756886.352815,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2574892.pt"
+                ]
+            },
+            {
+                "steps": 2599818,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2599818.onnx",
+                "reward": 27.790091067552567,
+                "creation_time": 1796756933.1876066,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2599818.pt"
+                ]
+            },
+            {
+                "steps": 2624904,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2624904.onnx",
+                "reward": 27.785666664441425,
+                "creation_time": 1796756973.0095918,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2624904.pt"
+                ]
+            },
+            {
+                "steps": 2649832,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2649832.onnx",
+                "reward": 24.811741560697556,
+                "creation_time": 1796757009.9024715,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2649832.pt"
+                ]
+            },
+            {
+                "steps": 2674760,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2674760.onnx",
+                "reward": 27.513567805290222,
+                "creation_time": 1796757049.3855734,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2674760.pt"
+                ]
+            },
+            {
+                "steps": 2699771,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2699771.onnx",
+                "reward": null,
+                "creation_time": 1796757097.7947602,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2699771.pt"
+                ]
+            },
+            {
+                "steps": 2724892,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2724892.onnx",
+                "reward": 27.649917383988697,
+                "creation_time": 1796757137.0725925,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2724892.pt"
+                ]
+            },
+            {
+                "steps": 2749865,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2749865.onnx",
+                "reward": 27.335684577624004,
+                "creation_time": 1796757174.4719043,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2749865.pt"
+                ]
+            },
+            {
+                "steps": 2774826,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2774826.onnx",
+                "reward": 25.575990452485925,
+                "creation_time": 1796757213.7932274,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2774826.pt"
+                ]
+            },
+            {
+                "steps": 2799813,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2799813.onnx",
+                "reward": 27.46752051303261,
+                "creation_time": 1796757252.257365,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2799813.pt"
+                ]
+            },
+            {
+                "steps": 2824962,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2824962.onnx",
+                "reward": 26.942168712615967,
+                "creation_time": 1796757293.7034285,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2824962.pt"
+                ]
+            },
+            {
+                "steps": 2849985,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2849985.onnx",
+                "reward": 27.498879353205364,
+                "creation_time": 1796757329.937184,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2849985.pt"
+                ]
+            },
+            {
+                "steps": 2874761,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2874761.onnx",
+                "reward": 23.93328650130166,
+                "creation_time": 1796757370.69145,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2874761.pt"
+                ]
+            },
+            {
+                "steps": 2899775,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2899775.onnx",
+                "reward": 24.778486735680524,
+                "creation_time": 1796757410.2323802,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2899775.pt"
+                ]
+            },
+            {
+                "steps": 2924903,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2924903.onnx",
+                "reward": 27.42013401389122,
+                "creation_time": 1796757450.7448096,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2924903.pt"
+                ]
+            },
+            {
+                "steps": 2949808,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2949808.onnx",
+                "reward": 27.608350783586502,
+                "creation_time": 1796757496.4652712,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2949808.pt"
+                ]
+            },
+            {
+                "steps": 2974836,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2974836.onnx",
+                "reward": 27.393181711435318,
+                "creation_time": 1796757537.2076514,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2974836.pt"
+                ]
+            },
+            {
+                "steps": 2999824,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2999824.onnx",
+                "reward": 25.927595486243565,
+                "creation_time": 1796757577.7283645,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-2999824.pt"
+                ]
+            },
+            {
+                "steps": 3000080,
+                "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-3000080.onnx",
+                "reward": 25.927595486243565,
+                "creation_time": 1796757577.8548868,
+                "auxillary_file_paths": [
+                    "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-3000080.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 3000080,
+            "file_path": "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart.onnx",
+            "reward": 25.927595486243565,
+            "creation_time": 1796757577.8548868,
+            "auxillary_file_paths": [
+                "C:\\Users\\Josh\\Desktop\\PROJECT496_training\\python\\results\\fights_naive_s1\\Kart\\Kart-3000080.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.2+cpu"
+    }
+}

@@ -1,0 +1,69 @@
+# REWARD REDESIGN SCREEN (overnight 2026-12-06/07): can a different base reward make pbrs race?
+#
+# Findings so far (tracks_stage3.yaml, tracksf2_stage3.yaml): naive races on all 6 runs;
+# pbrs gives up racing when cliffs arrive on 5 of 6 (fall penalty -10: 0/3 escape, -2:
+# 1/3, and the one that escaped lapped in 48 s against naive's 32 s). Potential-based
+# shaping cancels out once the critic has learned it, so pbrs follows the base reward,
+# and that gives almost no reason to race within the agent's look-ahead: with gamma 0.99
+# and a decision every 0.1 s the agent sees ~10 s ahead, while the next lap bonus can be
+# 32 s away.
+#
+# Each variant changes the BASE reward (the part both modes share), so a winner can be
+# rerun for naive and pbrs and the comparison stays fair. This screen trains pbrs only,
+# full 4M runs with the main experiment's schedule, so a winning run is a final run.
+# Variants are listed most promising first: the launcher runs them in this order.
+#
+#   g998      gamma 0.998 (trainer and shaping): ~50 s look-ahead, the lap bonus in view
+#   g998_f10  the same with the original fall penalty -10: does the horizon alone fix it?
+#   g995      gamma 0.995: ~20 s look-ahead, a middle ground with less noise than 0.998
+#   lap5      gamma 0.99 but a lap bonus of 5: a bigger prize instead of a longer view
+#
+#   python -m kart496.run_experiments configs/matrices/redesign_stage3.yaml --env build --num-envs 4 --parallel-runs 2 --seeds 1 2
+#
+# Run ids: redesign_<variant>_s<seed>, e.g. redesign_g998_s1.
+
+name: redesign
+
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 4000000
+  seeds: [1, 2, 3]
+  env_params:
+    track: mix
+    num_areas: 8
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    reward_mode: pbrs_dense
+    r_elimination_penalty: -2.0
+    gamma: 0.99
+  curriculum:
+    parameter: stage
+    measure: progress
+    signal_smoothing: false
+    min_lesson_length: 0
+    lessons:
+      - {value: 0, threshold: 0.10}
+      - {value: 1, threshold: 0.25}
+      - {value: 2, threshold: 0.50}
+      - {value: 3}
+
+runs:
+  - name: g998
+    env_params: {gamma: 0.998}
+    trainer_overrides: {reward_signals: {extrinsic: {gamma: 0.998}}}
+  - name: g998_f10
+    env_params: {gamma: 0.998, r_elimination_penalty: -10.0}
+    trainer_overrides: {reward_signals: {extrinsic: {gamma: 0.998}}}
+  - name: g995
+    env_params: {gamma: 0.995}
+    trainer_overrides: {reward_signals: {extrinsic: {gamma: 0.995}}}
+  - name: lap5
+    env_params: {r_lap_bonus: 5.0}
+  # Added 2026-12-07 after the screen. lap5 won: both pbrs seeds raced (95/93% in training)
+  # and drove HOOK and CIRCUIT without a fall (10 deterministic races each, ~31 s HOOK laps,
+  # as fast as naive); each gamma variant had one seed that failed on HOOK. This is the same
+  # base reward with naive shaping, so lap5 (pbrs) vs lap5_naive is a fair final comparison:
+  #   python -m kart496.run_experiments configs/matrices/redesign_stage3.yaml --env build --only lap5
+  - name: lap5_naive
+    env_params: {r_lap_bonus: 5.0, reward_mode: naive_dense}

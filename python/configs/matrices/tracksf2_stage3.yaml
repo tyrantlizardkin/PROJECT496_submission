@@ -1,0 +1,45 @@
+# MAIN EXPERIMENT, SECOND SET (2026-12-06): tracks_stage3.yaml with a softer fall penalty.
+#
+# Identical to tracks_stage3.yaml (four training circuits, HOOK held out, same budget,
+# curriculum and hyperparameters) except r_elimination_penalty = -2 instead of -10, in
+# both reward modes so the comparison stays fair.
+#
+# Why: in tracks_stage3.yaml all three pbrs seeds gave up racing when cliffs and the jump
+# arrived (stage 2) and crawled along the walls until the time limit. Potential-based
+# shaping cancels out once the critic has learned it, so pbrs optimises the base reward
+# alone, and there a -10 fall outweighed what racing earns within the agent's ~10 s
+# horizon.
+#
+#   python -m kart496.run_experiments configs/matrices/tracksf2_stage3.yaml --env build
+#
+# Run ids: tracksf2_naive_s1 ... tracksf2_pbrs_s3 (6 runs). The -10 runs (tracks_*) are kept.
+
+name: tracksf2
+
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 4000000
+  seeds: [1, 2, 3]
+  env_params:
+    track: mix
+    num_areas: 8
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    r_elimination_penalty: -2.0
+  curriculum:
+    parameter: stage
+    measure: progress            # fixed step shares, identical for both reward modes
+    signal_smoothing: false
+    min_lesson_length: 0
+    lessons:
+      - {value: 0, threshold: 0.10}    # stage 0 for the first 10% of the budget
+      - {value: 1, threshold: 0.25}    # stage 1 until 25%
+      - {value: 2, threshold: 0.50}    # stage 2 until 50%
+      - {value: 3}                     # stage 3 for the second half
+
+runs:
+  - name: naive
+    env_params: {reward_mode: naive_dense}
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}

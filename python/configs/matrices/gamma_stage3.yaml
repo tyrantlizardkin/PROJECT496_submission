@@ -1,0 +1,36 @@
+# GAMMA ON THE NEW BUILD (2026-12-08): the other fix from the redesign screen, re-run on the
+# final setup. pbrs only, the ORIGINAL lap bonus 1, gamma 0.998 (~50 s look-ahead instead of
+# ~10 s) in both the trainer and the shaping, fall -2, wall penalty in every mode (as in
+# final_stage3.yaml). Question: does a longer look-ahead alone keep pbrs racing through the
+# cliffs, as it did on the old build (redesign_g998: 2 of 2 raced)? The collapse, if any,
+# shows by ~2M steps, so a run stopped early still answers it.
+#
+#   python -m kart496.run_experiments configs/matrices/gamma_stage3.yaml --env build --num-envs 4 --parallel-runs 2
+name: gamma
+defaults:
+  trainer_config: ../trainer/kart_ppo.yaml
+  max_steps: 4000000
+  seeds: [1, 2]
+  env_params:
+    track: mix
+    num_areas: 10
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    reward_mode: pbrs_dense
+    r_lap_bonus: 1.0
+    r_elimination_penalty: -2.0
+    gamma: 0.998
+  trainer_overrides: {reward_signals: {extrinsic: {gamma: 0.998}}}
+  curriculum:
+    parameter: stage
+    measure: progress
+    signal_smoothing: false
+    min_lesson_length: 0
+    lessons:
+      - {value: 0, threshold: 0.10}
+      - {value: 1, threshold: 0.25}
+      - {value: 2, threshold: 0.50}
+      - {value: 3}
+runs:
+  - name: pbrs_g998

@@ -1,0 +1,85 @@
+# Curriculum 0 -> 1 -> 2 -> 3 in ONE run, written out by hand so it can be read and
+# used directly with mlagents-learn. The headline matrix (matrices/headline_stage3.yaml)
+# generates the same block from its "curriculum:" section, so normally you do not edit
+# this file; it is here as the readable reference.
+#
+# How a lesson ends: "measure: progress" compares (steps so far / max_steps) with the
+# threshold, i.e. each stage lasts a fixed share of the step budget:
+#     stage 0: first 10%, stage 1: next 15%, stage 2: next 25%, stage 3: the last 50%.
+# A fixed step count is the default rule because a *reward* threshold is not comparable
+# between reward modes (sparse, naive and potential-based pay different amounts for the
+# same driving), and the headline experiment must treat the three modes identically.
+# To advance on performance instead, set "measure: reward" and pick thresholds in
+# units of episode return for ONE mode (see the ML-Agents curriculum documentation).
+#
+# The agent is never told the stage. Unity reads "stage" at the start of each episode
+# and switches track features; the observation and action layouts never change.
+
+behaviors:
+  Kart:
+    trainer_type: ppo
+    hyperparameters:
+      batch_size: 1024
+      buffer_size: 20480
+      learning_rate: 3.0e-4
+      learning_rate_schedule: linear
+      beta: 5.0e-3
+      beta_schedule: constant
+      epsilon: 0.2
+      epsilon_schedule: linear
+      lambd: 0.95
+      num_epoch: 3
+    network_settings:
+      normalize: false
+      hidden_units: 256
+      num_layers: 2
+    reward_signals:
+      extrinsic:
+        gamma: 0.99
+        strength: 1.0
+    time_horizon: 256
+    max_steps: 4000000
+    summary_freq: 10000
+    checkpoint_interval: 25000
+    keep_checkpoints: 200
+    threaded: false
+
+environment_parameters:
+  reward_mode: 1.0
+  gamma: 0.99
+  num_areas: 8.0
+  stage:
+    curriculum:
+      - name: stage_0
+        completion_criteria:
+          measure: progress
+          behavior: Kart
+          signal_smoothing: false
+          min_lesson_length: 0
+          threshold: 0.10
+        value: 0.0
+      - name: stage_1
+        completion_criteria:
+          measure: progress
+          behavior: Kart
+          signal_smoothing: false
+          min_lesson_length: 0
+          threshold: 0.25
+        value: 1.0
+      - name: stage_2
+        completion_criteria:
+          measure: progress
+          behavior: Kart
+          signal_smoothing: false
+          min_lesson_length: 0
+          threshold: 0.50
+        value: 2.0
+      - name: stage_3
+        value: 3.0
+
+engine_settings:
+  time_scale: 20
+  no_graphics: true
+
+torch_settings:
+  device: cpu

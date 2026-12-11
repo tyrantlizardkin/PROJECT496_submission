@@ -1,0 +1,42 @@
+# SELF-PLAY (2026-12-08). Stage 4b: four cars per area, all
+# the same bot. ML-Agents ghost self-play (configs/trainer/kart_ppo_selfplay.yaml): one car
+# learns while the other three drive saved snapshots of it (half the time the latest one),
+# and the learning car rotates every 200k steps. Rivals are as fast as the bot, so it races
+# in traffic all the time. Same reward as fights_4a.yaml (knockout +5 / 5 s, spin-out +0.3,
+# no overtake bonus); 3 laps, 150 s. The ELO it logs assumes two sides and means nothing
+# here: judge by Kart/Place, Kart/Knockouts, Kart/Fell. 2M steps: only the learning car counts,
+# so it runs at ~220 steps/s per run (~2.5 h a pair), against ~590 for fights_4a.
+# Starts from rivals_<mode>_s<seed>, which must be complete.
+#
+#   python -m kart496.run_experiments configs/matrices/selfplay_final.yaml --env build --num-envs 4 --parallel-runs 2 --seeds 1
+name: selfplay
+defaults:
+  trainer_config: ../trainer/kart_ppo_selfplay.yaml
+  max_steps: 2000000
+  seeds: [1]
+  env_params:
+    stage: 4b
+    track: mix
+    num_areas: 5
+    laps_per_episode: 3
+    episode_time_limit: 150
+    paint_charge: false
+    paint_cliff: false
+    paint_jump: false
+    item_weight_boost: 0.5
+    item_weight_shot: 1.0
+    item_weight_pulse: 1.0
+    r_lap_bonus: 5.0
+    r_elimination_penalty: -2.0
+    r_overtake: 0.0
+    r_knockout: 5.0
+    r_spin_out: 0.3
+    knockout_window: 5.0
+    gamma: 0.99
+runs:
+  - name: naive
+    env_params: {reward_mode: naive_dense}
+    initialize_from: rivals_naive_s{seed}
+  - name: pbrs
+    env_params: {reward_mode: pbrs_dense}
+    initialize_from: rivals_pbrs_s{seed}

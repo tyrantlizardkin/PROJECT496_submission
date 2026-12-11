@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kart496"
+version = "0.1.0"
+description = "Experiment launcher, evaluation and log reading for the PROJECT496 hover-kart RL environment (CSC 496)."
+readme = "CODE_GUIDE.md"
+# ML-Agents' Python packages only support Python 3.10.1 to 3.10.12.
+requires-python = ">=3.10.1,<3.11"
+# Exact versions are pinned in requirements.txt (install that first).
+dependencies = [
+    "mlagents==1.1.0",
+    "mlagents-envs==1.1.0",
+    "torch>=2.1.1",
+    "onnx==1.15.0",
+    "onnxruntime>=1.16",
+    "tensorboard>=2.14",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "numpy>=1.23.5,<1.24",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+kart496-run = "kart496.run_experiments:main"
+kart496-eval = "kart496.evaluate:main"
+
+[tool.setuptools.packages.find]
+include = ["kart496*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
